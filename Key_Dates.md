@@ -6,11 +6,11 @@ Goal : A shiny application that allows you to create your own documents accordin
 
 - Starting on 22-03-2023
 
-- [ ] Complete and validate the key achievements 
 - [ ] Complete and validate "What would be a success for the mission as dev"
 - [ ] Complete and validate "What would be a success for the mission as user of the app"
 - [ ] Set up a meeting with future users ?
 - [ ] Explain the scheme defined
+- [ ] Define the output format of the surveys
 
 ## Sprint 2
 
