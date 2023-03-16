@@ -16,6 +16,11 @@ You are on the homepage of your surveyDesigner project.
 
 https://unhcr-americas.github.io/surveyDesigner
 
+You can find on this image a schema of the package :
+
+[![image](https://user-images.githubusercontent.com/37626302/225585206-b2f14ece-1665-432b-8813-032229a84b35.png)](https://excalidraw.com/#json=gcB0y5UnkCWBLML5Kw2Sq,nsEB6SaSsMmTXKyKg-icxQ)
+
+
 ## Minutes of meetings
 
 - Reading: https://github.com/unhcr-americas/surveyDesigner/wiki/Comptes-rendus
