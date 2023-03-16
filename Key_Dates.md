@@ -1,17 +1,16 @@
-## Key dates
+## Key_Dates
 
-- [ ] General presentation of the case study
-- [ ] Validation of the complete specifications
-- [ ] Receipt of all requested data
-  + [ ] : Complete data
-  + [ ] : Reproducible input-output examples for unit tests
-- [ ] End of all access steps: training to be followed at the client's premises, recovery of identifiers on their internal network
-- 2023-03-16: Start of R development (creation of repository)
-- [ ] Delivery v0.1 - package
-- [ ] Return of the Recipes package
-- [ ] Delivery v0.2 - Shiny application
-- [ ] Return of Shiny Recipes
-- [ ] Delivery of corrections
-- [ ] Final validation
-- [ ] Delivery of documentation and legal documents (gitdown, testdown, pkgdown)
+Goal : A shiny application that allows you to create your own documents according to your choice of survey indicators for the international with the possibility to make choices on the region, language and others
+
+## Sprint 1 
+
+- Starting on 22-03-2023
+
+- [ ] Complete and validate the key achievements 
+- [ ] Complete and validate "What would be a success for the mission as dev"
+- [ ] Complete and validate "What would be a success for the mission as user of the app"
+- [ ] Set up a meeting with future users ?
+- [ ] Explain the scheme defined
+
+## Sprint 2
 
