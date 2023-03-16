@@ -11,6 +11,8 @@ Goal : A shiny application that allows you to create your own documents accordin
 - [ ] Set up a meeting with future users ?
 - [ ] Explain the scheme defined
 - [ ] Define the output format of the surveys
+     - What would be the best for users
+     - How will they consume them ?
 
 ## Sprint 2
 
