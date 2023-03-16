@@ -1,16 +1,17 @@
 ## Key dates
 
-- [ ] Présentation générale du cas d'étude
-- [ ] Validation du cahier des charges complet
-- [ ] Réception de toutes les données demandées
-  + [ ] : Données complètes
-  + [ ] : Exemples reproductibles entrées - sorties pour les tests unitaires
-- [ ] Fin de toutes les étapes d'accès: formations à suivre chez le client, récupération des identifiants sur leur réseau interne
-- 2023-03-16: Début du développement R (création du dépôt)
-- [ ] Livraison v0.1 - package
-- [ ] Retour des Recettes package
-- [ ] Livraison v0.2 - application Shiny
-- [ ] Retour des Recettes Shiny
-- [ ] Livraison des corrections
-- [ ] Validation finale
-- [ ] Livraison de la documentation et des documents légaux (gitdown, testdown, pkgdown)
+- [ ] General presentation of the case study
+- [ ] Validation of the complete specifications
+- [ ] Receipt of all requested data
+  + [ ] : Complete data
+  + [ ] : Reproducible input-output examples for unit tests
+- [ ] End of all access steps: training to be followed at the client's premises, recovery of identifiers on their internal network
+- 2023-03-16: Start of R development (creation of repository)
+- [ ] Delivery v0.1 - package
+- [ ] Return of the Recipes package
+- [ ] Delivery v0.2 - Shiny application
+- [ ] Return of Shiny Recipes
+- [ ] Delivery of corrections
+- [ ] Final validation
+- [ ] Delivery of documentation and legal documents (gitdown, testdown, pkgdown)
+
