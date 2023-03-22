@@ -20,7 +20,7 @@ You can find on this image a schema of the package based on two high level [R6 c
 
 ### Sprint
 
-Development work is organized through [Sprints](https://github.com/unhcr-americas/surveyDesigner/wiki/Sprint-and-weekly-Report) so that there's always a prototype to showcase 
+Development work is organized through [Sprints](https://github.com/unhcr-americas/surveyDesigner/wiki/What-would-be-a-success-for-the-mission-as-dev) and [Regular Situation Points](https://github.com/unhcr-americas/surveyDesigner/wiki/Sprint-and-weekly-Report) so that there's always a prototype to showcase 
 
 ### Monitoring tickets with Dashboard 
 
