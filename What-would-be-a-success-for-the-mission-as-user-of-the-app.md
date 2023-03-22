@@ -1,3 +1,10 @@
+## Supporting questionnaire design​ processes
+
+*   Constructing a questionnaire with online interface from scratch became extremely easy, but at the same time it also become very easy to replicate questionnaire design flaw and even more challenging to enforce good practices ​
+
+*   Building a good and reliable questionnaire requires a lot of testing (encoding, cognitive, etc.).​
+
+*   Rather than writing from scratch, it is better to leverage the existing knowledge that could be embedded in a templating system that would allow to __start from indicators, rather than questions__.
 
 
 The success is based on the implementation of two user stories which are linked to the organization of __integrated survey data collection processes__.
