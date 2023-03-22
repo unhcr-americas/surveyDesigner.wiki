@@ -5,15 +5,15 @@ Make sure to implement good practices to organize the projects - high level scop
 
 ## Sprint 1 Objectives
 
-Definethe 2 main [R6 class](https://r6.r-lib.org/articles/Introduction.html) that will allow to generate the SurveyDesigner output.
+Agree on the project development parameters: 
 
-Agree that output will be first created and demonstrated through Vignettes
+ * Define the 2 main [R6 class](https://r6.r-lib.org/articles/Introduction.html) that will allow to generate the SurveyDesigner output.
 
-Once this is validated by field colleagues, the shiny app interface will be created. 
+ * Agree that output will be first created and demonstrated through Vignettes
 
-Development will be organized through Sprint - 
+ * Once this is validated by field colleagues, the shiny app interface will be created. 
 
-Each sprint is closed with a valid package version - i.e. a series of functions demonstrated through a vignette
+ * Development will be organized through Sprint - Each sprint is closed with a valid package version - i.e. a series of functions demonstrated through a vignette
 
 ## Sprint 2 Objectives
 
