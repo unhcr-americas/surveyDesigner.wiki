@@ -3,7 +3,8 @@
 The success is based on the implementation of two user stories 
 
 ## For the Survey Manager at Operation Level
-[![image](https://user-images.githubusercontent.com/1789444/226967815-b8b85384-c33f-495b-803a-c052a71afaa2.png)](https://excalidraw.com/#json=_BeiB8ciwUGNhYfoRY9ob,ekBYtfxj6q9Bo-UWRh-Abg)
+
+[![image](https://user-images.githubusercontent.com/1789444/226973633-60254a0f-18f7-49d1-b3cc-af0fd93af634.png)](https://excalidraw.com/#json=iHntfQg6XEo8GtlS7dYj8,7ldRbELaTDIZuPp_u6rHyw)
 
 
 ##  For the survey referential manager at Regional Level 
