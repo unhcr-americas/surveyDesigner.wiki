@@ -25,12 +25,13 @@ You can find on this image a schema of the package :
 - Reading: https://github.com/unhcr-americas/surveyDesigner/wiki/Comptes-rendus
 
 ## Dashboard
-
-** Have to be implemented by Edouard **
-The project ticket progress dashboard: https://github.com/unhcr-americas/surveyDesigner/projects/1
+A dashboard is used to [overview tickets](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
 
 - Tickets that ThinkR developers are blocked on are listed in the `blocked` column. Please explore these tickets and answer the questions.
 - Once you respond or are named in a ticket, you will receive an email if a new response is added
+
+
+Link to [Survey Designer project ticket progress dashboard](https://github.com/orgs/unhcr-americas/projects/1)
 
 ## Issues / Tickets
 
