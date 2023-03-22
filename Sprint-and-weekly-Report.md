@@ -2,7 +2,7 @@
 
 Goal : A shiny application that allows you to create your own documents according to your choice of survey indicators for the international with the possibility to make choices on the region, language and others
 
-## Sprint 0   08-03-2023
+## Sprint 0  -- 08-03-2023
 
 Organise project in github - documentation - standards
 
@@ -18,7 +18,7 @@ Clarify Output = one or more xlsform!
  *  Set # of data collection waves
 
 
-## Sprint 1  Starting on 22-03-2023
+## Sprint 1 -- Starting on 22-03-2023
 
 Objectives
 
