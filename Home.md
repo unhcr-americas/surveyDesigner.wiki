@@ -1,16 +1,11 @@
 ## Welcome to the surveyDesigner wiki!
 
-- Wiki: https://github.com/unhcr-americas/surveyDesigner/wiki/Home
 - Project documentation: https://unhcr-americas.github.io/surveyDesigner
-    + Documentation to unzip locally: https://github.com/unhcr-americas/surveyDesigner/archive/refs/heads/gh-pages.zip
-- Reports: https://github.com/unhcr-americas/surveyDesigner/wiki/Comptes-rendus
-- Weekly evolution: https://github.com/unhcr-americas/surveyDesigner/wiki/Weekly
-- Dashboard: https://github.com/unhcr-americas/surveyDesigner/projects/1
-
-
+- Wiki to document the development: https://github.com/unhcr-americas/surveyDesigner/wiki/Home
+- Ticket Dashboard: https://github.com/unhcr-americas/surveyDesigner/projects/1
+- Weekly Sprint: https://github.com/unhcr-americas/surveyDesigner/wiki/Sprint-and-weekly-Report
 
 ## Package Architecture 
-
 
 You can find on this image a schema of the package based on two high level [R6 class](https://r6.r-lib.org/articles/Introduction.html):
 
