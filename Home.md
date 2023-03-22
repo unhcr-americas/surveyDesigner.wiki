@@ -9,9 +9,9 @@
 
 You can find on this image a schema of the package based on two high level [R6 class](https://r6.r-lib.org/articles/Introduction.html):
 
- - Referential  
+ - Referential  - this object reflects all the elements managed by the [`referential-manager`](https://github.com/unhcr-americas/surveyDesigner/wiki/What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-survey-referential-manager-at-regional-level)
 
- - Questionnaires 
+ - Questionnaires  - this object reflects all the elements managed by the [`survey-manager`](https://github.com/unhcr-americas/surveyDesigner/wiki/What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-survey-manager-at-operation-level). It transforms the referential into one or more than one contextualized questionnaires
 
 
 [![image](https://user-images.githubusercontent.com/37626302/226947306-7fcda0a8-0155-499a-8ef6-6d5384400d8d.png)](https://excalidraw.com/#json=MLZ_kqnc5dWFE4DoMAYbV,iTNJ40WGFkxTBEHpybCN6Q)
