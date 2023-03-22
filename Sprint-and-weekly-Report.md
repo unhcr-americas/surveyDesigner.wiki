@@ -1,15 +1,19 @@
-## Key_Dates
+## Project Business Case
 
 Goal : A shiny application that allows you to create your own documents according to your choice of survey indicators for the international with the possibility to make choices on the region, language and others
 
-## Sprint 1 
+## Sprint 0   08-03-2023
 
-- Starting on 22-03-2023
+Organise project in github - documentation - standards
+
+## Sprint 1  Starting on 22-03-2023
+
+Objectives
 
 - [ ] Complete and validate "What would be a success for the mission as dev"
 - [ ] Complete and validate "What would be a success for the mission as user of the app"
 - [ ] Set up a meeting with future users ?
-- [ ] Explain the scheme defined
+- [ ] Explain the architecture
 ![image](https://user-images.githubusercontent.com/37626302/225584800-c9c5d40c-8e9a-432c-8cd1-aa2e4eb7389f.png)
 
 - [ ] Define the output format of the surveys
