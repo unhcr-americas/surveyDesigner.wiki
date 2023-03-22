@@ -6,6 +6,18 @@ Goal : A shiny application that allows you to create your own documents accordin
 
 Organise project in github - documentation - standards
 
+
+Clarify Output = one or more xlsform! 
+
+ *  Define indicators to cover for the year
+
+ *  Set up geography
+ 
+ *   Set up Collection  Mode
+
+ *  Set # of data collection waves
+
+
 ## Sprint 1  Starting on 22-03-2023
 
 Objectives
