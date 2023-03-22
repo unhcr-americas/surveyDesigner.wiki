@@ -18,6 +18,10 @@ You can find on this image a schema of the package based on two high level [R6 c
 
 ## Tools for project documentation
 
+### Sprint
+
+Development work is organized through [Sprints](https://github.com/unhcr-americas/surveyDesigner/wiki/Sprint-and-weekly-Report) so that there's always a prototype to showcase 
+
 ### Monitoring tickets with Dashboard 
 
 A dashboard is used to [overview tickets](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
