@@ -3,7 +3,6 @@
 - Project documentation: https://unhcr-americas.github.io/surveyDesigner
 - Wiki to document the development: https://github.com/unhcr-americas/surveyDesigner/wiki/Home
 - Ticket Dashboard: https://github.com/unhcr-americas/surveyDesigner/projects/1
-- Weekly Sprint: https://github.com/unhcr-americas/surveyDesigner/wiki/Sprint-and-weekly-Report
 
 ## Package Architecture 
 
@@ -20,7 +19,7 @@ You can find on this image a schema of the package based on two high level [R6 c
 
 ### Sprint
 
-Development work is organized through [Sprints](https://github.com/unhcr-americas/surveyDesigner/wiki/What-would-be-a-success-for-the-mission-as-dev) and [Regular Situation Points](https://github.com/unhcr-americas/surveyDesigner/wiki/Sprint-and-weekly-Report) so that there's always a prototype to showcase 
+Development work is organized through [Scope](https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app), [Sprints](https://github.com/unhcr-americas/surveyDesigner/wiki/B-Sprints:-What-would-be-a-success-for-the-mission-as-dev) and [Regular Situation Points](https://github.com/unhcr-americas/surveyDesigner/wiki/C-Situation-Point) so that there's always a prototype to showcase 
 
 ### Monitoring tickets with Dashboard 
 
@@ -52,9 +51,9 @@ Upon validation, you will see the "Validation Criteria" section evolve with inst
 
 Then, we will close the ticket and reopen all those that would be necessary
 
-### Note about checkboxes
+### Note about check-boxes
 
-If you open the issue from within the Board, the checkboxes do not work properly.
+If you open the issue from within the Board, the check-boxes do not work properly.
 You need to open the issue as full screen in a new tab:
 
 -  either CRTL + Click from the board to open in a new tab,
