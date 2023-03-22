@@ -8,11 +8,8 @@
 - Dashboard: https://github.com/unhcr-americas/surveyDesigner/projects/1
 
 
-## Welcome
 
-You are on the homepage of your surveyDesigner project.  
-
-## Presentation of the technical documentation of the package
+## Package Architecture 
 
 
 You can find on this image a schema of the package based on two high level [R6 class](https://r6.r-lib.org/articles/Introduction.html):
@@ -69,7 +66,7 @@ You need to open the issue as full screen in a new tab:
 -  or click a second time on the title so that the issue opens up in a new page.
 
 
-## Issues / Tickets
+### Issues / Tickets
 
 The issues interface shows the content of the request and then the list of questions and answers. It also contains a full history of status changes.
 
