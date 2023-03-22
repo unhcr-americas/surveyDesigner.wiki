@@ -16,9 +16,9 @@ You can find on this image a schema of the package based on two high level [R6 c
 
 [![image](https://user-images.githubusercontent.com/37626302/226947306-7fcda0a8-0155-499a-8ef6-6d5384400d8d.png)](https://excalidraw.com/#json=MLZ_kqnc5dWFE4DoMAYbV,iTNJ40WGFkxTBEHpybCN6Q)
 
-## Dashboard
+## Tools for project documentation
 
-### Monitoring ticket 
+### Monitoring tickets with Dashboard 
 
 A dashboard is used to [overview tickets](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
 
