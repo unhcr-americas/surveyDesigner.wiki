@@ -18,7 +18,7 @@ https://unhcr-americas.github.io/surveyDesigner
 
 You can find on this image a schema of the package :
 
-[![image](https://user-images.githubusercontent.com/37626302/226945449-4558fa09-c18a-4bf1-a3de-23d8a7d39343.png)](https://excalidraw.com/#json=AM_x_3EOfi9I1ertp8mtp,qKE-ULtB28J75kk7caPyIA)
+[[![image](https://user-images.githubusercontent.com/37626302/226945449-4558fa09-c18a-4bf1-a3de-23d8a7d39343.png)](https://excalidraw.com/#json=AM_x_3EOfi9I1ertp8mtp,qKE-ULtB28J75kk7caPyIA)](https://excalidraw.com/#json=RR69q_leeU1PHWv30cjiR,3iq2KlhLaq2HICBgglmXPA)
 
 
 ## Minutes of meetings
