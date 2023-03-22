@@ -1,6 +1,14 @@
 
 
-The success is based on the implementation of two user stories 
+The success is based on the implementation of two user stories which are linked to the organization of __integrated survey data collection processes__.
+
+This involves the collaborative work between:
+
+*  on one side the Survey manager in the Operation that has to organize data collection over multiple data collection waves and modes in order to generates standard indicators 
+
+
+*  on the other side the survey referential manager at Regional Level that has validate the questionnaires used in operations to ensure that they follow standard codebook and good practices. 
+
 
 ## For the Survey Manager at Operation Level
 
