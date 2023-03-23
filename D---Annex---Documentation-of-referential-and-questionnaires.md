@@ -53,6 +53,7 @@ Note that the geographic referential is managed under choices - it can be filter
 
  *  `type`
  *  `name`
+ *  `block` This a way to note how different indicators should be consistently calculated together - it will ease quick selection of multiple indictors withon one instructions - for instance all indicators that linked to the same selected impact or outcome
  *  `labelReport`
  *  `hintReport`
  *  `chapter`
@@ -76,19 +77,13 @@ Note that the geographic referential is managed under choices - it can be filter
  *  `name_choices`
 
 
-# indicator mode
-
- *  `name`
- *  `name_mode`
-
-
 # questionnaires
 
 They represent an object with one or more than one fully compliant xlsform
 
 In order to build the `questionaires` from the referential , the survey manager will need to set up a series of filters
 
-1. select multiple indicators  
+1. select multiple indicators  or indicators block - cf above definition of indicators
 
 2. select target population  
 
