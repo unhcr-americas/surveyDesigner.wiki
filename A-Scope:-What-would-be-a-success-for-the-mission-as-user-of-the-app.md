@@ -19,10 +19,15 @@ This involves the collaborative work between:
 
 ## For the Survey Manager at Operation Level
 
+The survey manager at Operation level will mostly benefit from a tool to manage the __Annual Survey Management Cycle__ so that resources allocation can be optimized.
+
 [![image](https://user-images.githubusercontent.com/1789444/226973633-60254a0f-18f7-49d1-b3cc-af0fd93af634.png)](https://excalidraw.com/#json=iHntfQg6XEo8GtlS7dYj8,7ldRbELaTDIZuPp_u6rHyw)
 
 
 ##  For the survey referential manager at Regional Level 
+
+The survey referential manager at Regional Level  will mostly benefit from a tool to pro-actively enforce __Quality Assurance for Survey Data Collection__.
+
 [![image](https://user-images.githubusercontent.com/1789444/226971453-e1544401-2eb0-4633-8115-22d7d0353a5f.png)](https://excalidraw.com/#json=Lm1M4-AHJN4Dn4-HUiFBs,oaBK5ouCCsHGoj1Wjy4dnQ)
 
  
