@@ -1,6 +1,6 @@
 # referential 
 
-The `referential` is the central piece of the {SurveyDesigner}. It includes the documentation of both indicators, linked questions and geographic referential. `Questionnaires` are essentially generated out of this initial object and includes one or more than one  `XlsForm`, i.e the definition of a form that can be used within multiple type of [data collection servers](https://xlsform.org/en/#tools-that-support-xlsforms)
+The `referential` is the central piece of the {SurveyDesigner}. It includes the documentation of both indicators, linked questions and geographic referential. `Questionnaires` are essentially generated out of this initial object and includes one or more than one  `XlsForm`, i.e the definition of a form that can be used within [multiple types of data collection servers](https://xlsform.org/en/#tools-that-support-xlsforms)
 
 For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheet covering the different dimensions of the `referential` . 
 
@@ -41,19 +41,20 @@ For the questions part, the referential will match the standard xlsform structur
  *  `media::image` [xlsform Ref](https://xlsform.org/en/#media)
  *  `contextualize` boolean indicates if contextualizing the label is allowed  
  *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
- *  `duration`
+ *  `duration` integer represent the number of second necessary to read the questions and the  linked answers (if the question is type select). This can be estimated by a function like [interview_duration](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/interview_duration.html). This variable is used to define if the total form interview remains within an acceptable total duration - aka 40 to 50 minutes and eventually suggest to spit the questionnaire within multiple data collection wave
  *  `block` This a way to note how different questions should remain grouped together - See also https://xlsform.org/en/#grouping-questions 
  *  `sequence`
- *  `mode`
+ *  `mode` factor with possible value being  CAPI, CATI, and CAWI, which stand for Computer Assisted Personal Interviewing, Computer Assisted Telephone Interviewing, and Computer Assisted Web Interviewing. cf an explanation [here](https://www.geopoll.com/blog/capi-cati-cawi-research-methods)
  *  `chapter`
  *  `subchapter`
- *  `labelReport`
- *  `hintReport`
+ *  `labelReport` - This should be a short label for the variable  - less than 80 char - will be used for reporting purpose so that it displays well in a chart 
+ *  `hintReport` Can be used to provide a longer description of the variable - as well as potential green, orange, red standard threshold value for the variable when interpreting it.. 
 
 ## choices
 
-Note that the geographic referential is managed under choices - it can be filtered with the 2 columns `country`&  `admin1`
-Also many reponses options should map established [classification](https://im.unhcr.org/qb/classifications)
+Note that the geographic referential is managed under choices - it can be filtered with the 2 columns `country`&  `admin1`. Geographic referential name should align with the [Common Operational Dataset Pcode](https://cod.unocha.org/)
+
+Also many responses options should map established [classification](https://im.unhcr.org/qb/classifications)
 
 
  *  `list_name`
@@ -62,6 +63,7 @@ Also many reponses options should map established [classification](https://im.un
  *  `order`
  *  `country`
  *  `admin1`
+ *  `labelReport` - This should be a short label for the modality  - less than 40 char - will be used for reporting purpose so that it displays well in a chart 
  *  `contextualize` boolean indicates if contextualizing the label is allowed  
  *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
 
