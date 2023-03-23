@@ -1,8 +1,13 @@
 ## Welcome to the surveyDesigner wiki!
 
-An app to support questionnaire design processes. This app is one of the 3 tools to support survey processes through Design, [Collection](https://edouard-legoupil.github.io/HighFrequencyChecks/docs/) & [Analysis](https://edouard-legoupil.github.io/kobocruncher/)
+An app to support questionnaire design processes. This app is one of the 3 tools to support survey processes through Design, [Collection](https://edouard-legoupil.github.io/HighFrequencyChecks/docs/) & [Analysis](https://edouard-legoupil.github.io/kobocruncher/). 
 
 [![image](https://user-images.githubusercontent.com/1789444/227365905-c2c3cf7b-4519-4033-89c2-4f81e95103e7.png)](https://excalidraw.com/#json=T5e9Cv6rDoCxZwLunuV5M,5H_4ynRxuydIQCfURRjAJQ)
+
+Those components relies on a minimized __technology stack__ that includes:
+ 1. A data collection server: [Kobotoolbox](https://kobo.unhcr.org/) with its [XlsForm](https://xlsform.org/en/) standard, 
+ 2. A data documentation server: [RIDL](https://ridl.unhcr.org/) based on [CKAN](https://github.com/okfn/ckanext-unhcr)
+ 3. A data processing server: [RstudioConnect](https://rstudio.unhcr.org/) with dedicated package and app based on [R statistical language](humanitarian-user-group.github.io/) 
 
 
 ## Entry Points
