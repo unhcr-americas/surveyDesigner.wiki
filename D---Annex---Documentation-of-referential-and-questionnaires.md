@@ -6,11 +6,11 @@ For convenience, it suggested that `referential`  are managed as `.xlsx` file wi
 
 There might be different series of distinct referential matching very different data collection context and/or region (as each region comes with specific languages translation requirement to maintain..). For instance:
  * `household_survey` - a set of indicator to be measure on stock population
- * `flow_monitoring` - a set of indicators specific to population in transit or in the move - not planning to establish an habitual residense for more than a year
+ * `flow_monitoring` - a set of indicators specific to population in transit or in the move - not planning to establish an habitual residence for more than a year
  * `key_informant`  - a set of indicators (mostly qualitative) collected from "persons with knowledge"
  * `beneficiary_monitoring`  - a set of indicators to be collected on regular basis from the beneficiaries of a specific programme
 
-For the initial prototype, we will focus on  `household_survey` in the `americas`
+For the initial prototype, we will focus on  `household_survey` in the `americas`. Though the business logic should work independently from the type of `referential`, making the application re-usable and adaptable in multiple contexts and potentially different organizations.
 
 Once loaded, the referential should be searchable in a similar way than the [Question Bank](https://im.unhcr.org/qb/)
 
