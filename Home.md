@@ -1,5 +1,10 @@
 ## Welcome to the surveyDesigner wiki!
 
+An app to support questionnaire design processes
+
+## Entry Points
+
+- Project Scope: https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app
 - Project documentation: https://unhcr-americas.github.io/surveyDesigner
 - Wiki to document the development: https://github.com/unhcr-americas/surveyDesigner/wiki/Home
 - Ticket Dashboard: https://github.com/unhcr-americas/surveyDesigner/projects/1
