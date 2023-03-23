@@ -4,7 +4,7 @@ The `referential` is the central piece of the {SurveyDesigner}. It includes the 
 
 For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheet covering the different dimensions of the `referential` . 
 
-There might be different series of distinct referential matching very different data collection context and/or region (as each region comes with specific languages translation requirement to maintain..). For instance:
+There might be different series of distinct referentials, each matching very different data collection context and/or region (as each region comes with specific languages translation requirement to maintain..). For instance:
  * `household_survey` - a set of indicator to be measure on stock population
  * `flow_monitoring` - a set of indicators specific to population in transit or in the move - not planning to establish an habitual residence for more than a year
  * `key_informant`  - a set of indicators (mostly qualitative) collected from "persons with knowledge"
@@ -41,16 +41,19 @@ For the questions part, the referential will match the standard xlsform structur
  *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
  *  `duration` integer represent the number of second necessary to read the questions and the  linked answers (if the question is type select). This can be estimated by a function like [interview_duration](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/interview_duration.html). This variable is used to define if the total form interview remains within an acceptable total duration - aka 40 to 50 minutes and eventually suggest to spit the questionnaire within multiple data collection wave
  *  `block` This a way to note how different questions should remain grouped together - See also https://xlsform.org/en/#grouping-questions 
- *  `sequence`
+ *  `block_sequence` integer defining the sequence for the this block within the interview flow
+ *  `sequence` integer defining the sequence for the variable within the block
  *  `mode` factor with possible value being  CAPI, CATI, and CAWI, which stand for Computer Assisted Personal Interviewing, Computer Assisted Telephone Interviewing, and Computer Assisted Web Interviewing. cf an explanation [here](https://www.geopoll.com/blog/capi-cati-cawi-research-methods)
- *  `chapter`
- *  `subchapter`
- *  `labelReport` - This should be a short label for the variable  - less than 80 char - will be used for reporting purpose so that it displays well in a chart 
- *  `hintReport` Can be used to provide a longer description of the variable - as well as potential green, orange, red standard threshold value for the variable when interpreting it.. 
+ *  `check` define what type, if any, of [High Frequency Check](https://edouard-legoupil.github.io/HighFrequencyChecks/docs/index.html) should be applied using this variable 
+ *  `chapter` string defines a high level research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
+ *  `subchapter` string defines a high level sub research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
+ *  `labelReport` - This should be a short label for the variable  - less than 80 char - will be used for reporting purpose so that it displays well in a chart - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
+ *  `hintReport` Can be used to provide a longer description of the variable - as well as potential green, orange, red standard threshold value for the variable when interpreting it.. - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
+ * `keyword` list of associated keyword as defined in [RIDL](http://ridl.unhcr.org) - cf [schema](https://github.com/okfn/ckanext-unhcr/blob/develop/ckanext/unhcr/schemas/dataset.json#L:158:L391)
 
 ## choices
 
-Note that the geographic referential is managed under choices - it can be filtered with the 2 columns `country`&  `admin1`. Geographic referential name should align with the [Common Operational Dataset Pcode](https://cod.unocha.org/)
+Note that the geographic referential is managed under choices - it can be filtered with the 2 dedicated `list_name`: `country`&  `admin1`. Geographic referential name should align with the [Common Operational Dataset Pcode](https://cod.unocha.org/)
 
 Also many responses options should map established [classification](https://im.unhcr.org/qb/classifications)
 
@@ -58,10 +61,9 @@ Also many responses options should map established [classification](https://im.u
  *  `list_name` this should be referenced within `type` when type starts with `select_one` or `select_multiple`
  *  `name` unique id for the modality - __defined as a standard global codebook__
  *  `label::Language ()`
- *  `order`
- *  `country`
- *  `admin1`
- *  `labelReport` - This should be a short label for the modality  - less than 40 char - will be used for reporting purpose so that it displays well in a chart 
+ *  `order` integer  - if null the variable is not considered as ordinal -   used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
+ *  `country` - can be used to define modalities option that would be used only for a specific country
+ *  `labelReport` - This should be a short label for the modality  - less than 40 char - will be used for reporting purpose so that it displays well in a chart - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
  *  `contextualize` boolean indicates if contextualizing the label is allowed  
  *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
 
@@ -72,18 +74,19 @@ cf [Question Bank](https://im.unhcr.org/qb/indicators)
  *  `type` should be either `select_one` or `numeric`
  *  `name` unique id for the indicator - __defined as a standard global codebook__
  *  `block` This a way to note how different indicators should be consistently calculated together - it will ease quick selection of multiple indicators with one single instructions - for instance all indicators that linked to the same selected impact or outcome
- *  `labelReport` - This should be a short label for the indicators  - less than 80 char - will be used for reporting purpose so that it displays well in a chart 
- *  `hintReport` Can be used to provide a longer description of the indicators - as well as potential green, orange, red standard threshold value for the indicator when interpreting it.. 
- *  `chapter`
- *  `subchapter`
- *  `calculation`
- *  `unit`
- *  `accuracy`
- *  `mode_CAPI`
- *  `mode_CATI`
- *  `mode_CAWI`
- *  `metadata` indicates limitation for the indicator
+ *  `labelReport` - This should be a short label for the indicators  - less than 80 char - will be used for reporting purpose so that it displays well in a chart  - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
+ *  `hintReport` Can be used to provide a longer description of the indicators - as well as potential green, orange, red standard threshold value for the indicator when interpreting it..  - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
+ *  `chapter` string defines a high level research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
+ *  `subchapter` string defines a high level sub research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
+ *  `calculation` R statement used to create the indicator based on the __standard global codebook__ and assuming that the data object that will be build from the dataset exported from kobo is a [kobcrunhcer datalist](https://edouard-legoupil.github.io/kobocruncher/reference/kobo_data.html)
+ *  `unit` string unit for the indicator
+ *  `accuracy` expected level of accuracy for the indicators - can be used to prioritize the indicators over multiple data collection waves
+ *  `mode_CAPI` bolean indicates if the indicator can be collected with CAPI - Computer Assisted Personal Interviewing- then requires that there's an entry in `choices[["mode"]]` with this specific mode 
+ *  `mode_CATI` bolean indicates if the indicator can be collected with CATI - Computer Assisted Telephone Interviewing - then requires that there's an entry in `choices[["mode"]]` with this specific mode 
+ *  `mode_CAWI` bolean indicates if the indicator can be collected with CAWI - Computer Assisted Web Interviewing - then requires that there's an entry in `choices[["mode"]]` with this specific mode 
+ *  `metadata` indicates limitation for the indicator - this provides in-depth documentation on the indicator concept and methodology
  *  `link` provides a link to any established official documentation on the indicator
+ * `keyword` list of associated keyword as defined in [RIDL](http://ridl.unhcr.org) - cf [schema](https://github.com/okfn/ckanext-unhcr/blob/develop/ckanext/unhcr/schemas/dataset.json#L:158:L391)
 
 ## indicator_survey
 
@@ -104,7 +107,7 @@ This table allows to ensure that we have all required modalities (aka response o
 This table maps the relation one to many between one indicator and all the population group that the indicator can apply to.
 
  *  `name` unique id for the indicator
- *  `name_population` factor -  for instance for household survey this can be either  "Refugees (REF)", "Asylum seekers (ASY)" , , "Internally displaced persons (IDP)", "Other people in need of international protection (OIP)", "Stateless Persons (STA)", "Others of concern to UNHCR (OOC)"  or "Host community (HCT)" 
+ *  `name_population` factor -  for instance for household survey this can be either  "Refugees (REF)", "Asylum seekers (ASY)" , "Internally displaced persons (IDP)", "Other people in need of international protection (OIP)", "Stateless Persons (STA)", "Others of concern to UNHCR (OOC)"  or "Host community (HCT)" 
 
 ## indicator_dissagregation
 
