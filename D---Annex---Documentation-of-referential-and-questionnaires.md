@@ -100,9 +100,13 @@ This table maps the relation one to many between one indicator and all the poten
 
 # questionnaires
 
-They represent an object with one or more than one fully compliant xlsform
+They represent an object with one or more than one fully compliant `xlsform objects`, created out of the referential.
 
-In order to build the `questionaires` from the referential , the survey manager will need to set up a series of filters
+All of the `xlsform objects` should be valid - Validation can be made using a dedicated python package [pyxform](https://github.com/XLSForm/pyxform)
+ Each single `xlsform objects` should at least the combination of data collection mode and wave - for instance CATI_wave1 , CAPI_wave1,  CAPI_wave2, etc.
+
+
+In order to build the `questionaires` from the referential , the survey manager will need to set up a series of filters and include some additional information for contextualisation: 
 
 1. select multiple indicators  or indicators block - cf above definition of indicators
 
@@ -115,5 +119,4 @@ In order to build the `questionaires` from the referential , the survey manager 
 5. indicate how many data collection waves can be organized  
 
 6. Define the settings - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet)
-
-A specific Python package - [pyxform](https://github.com/XLSForm/pyxform) can be used to validate each xlsform format. 
+ 
