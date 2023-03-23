@@ -42,6 +42,17 @@ Upon validation, you will see the "Validation Criteria" section evolve with inst
 
 Then, we will close the ticket and reopen all those that would be necessary
 
+### Monitoring tickets with Dashboard 
+
+A dashboard is used to [overview tickets](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
+
+- Tickets that developers are working on are blocked on are listed in the `blocked` column. Please explore these tickets and answer the questions.
+- Once you respond or are named in a ticket, you will receive an email if a new response is added
+- Validation is done by the clients, on tickets added to the Project "Validation" column
+
+
+Link to [Survey Designer project ticket progress dashboard](https://github.com/orgs/unhcr-americas/projects/1)
+
 ### Note about check-boxes
 
 If you open the issue from within the Board, the check-boxes do not work properly.
@@ -51,17 +62,6 @@ You need to open the issue as full screen in a new tab:
 -  or click a second time on the title so that the issue opens up in a new page.
 
 
-
-### Monitoring tickets with Dashboard 
-
-A dashboard is used to [overview tickets](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
-
-- Tickets that ThinkR developers are blocked on are listed in the `blocked` column. Please explore these tickets and answer the questions.
-- Once you respond or are named in a ticket, you will receive an email if a new response is added
-- Validation is done by the clients, on tickets added to the Project "Validation" column
-
-
-Link to [Survey Designer project ticket progress dashboard](https://github.com/orgs/unhcr-americas/projects/1)
 
 ### Sprint
 
