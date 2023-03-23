@@ -16,13 +16,11 @@ Once loaded, the referential should be searchable in a similar way than the [Que
 
 Below is a description of each worksheet within the spreadsheet. A link to an existing standard is included whenever possible.
 
-
-
 ## survey 
 For the questions part, the referential will match the standard xlsform structure with additional column
 
  *  `type` [xlsform Ref](https://xlsform.org/en/#question-types)
- *  `name` this is the name for the variable
+ *  `name` unique id for the variable - __defined as a standard global codebook__
  *  `label::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
  *  `hint::Language ()` [xlsform Ref](https://xlsform.org/en/#hints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
  *  `required` [xlsform Ref](https://xlsform.org/en/#required)
@@ -57,8 +55,8 @@ Note that the geographic referential is managed under choices - it can be filter
 Also many responses options should map established [classification](https://im.unhcr.org/qb/classifications)
 
 
- *  `list_name`
- *  `name`
+ *  `list_name` this should be referenced within `type` when type starts with `select_one` or `select_multiple`
+ *  `name` unique id for the modality - __defined as a standard global codebook__
  *  `label::Language ()`
  *  `order`
  *  `country`
@@ -71,8 +69,8 @@ Also many responses options should map established [classification](https://im.u
 
 cf [Question Bank](https://im.unhcr.org/qb/indicators)
 
- *  `type`
- *  `name`
+ *  `type` should be either `select_one` or `numeric`
+ *  `name` unique id for the indicator - __defined as a standard global codebook__
  *  `block` This a way to note how different indicators should be consistently calculated together - it will ease quick selection of multiple indicators with one single instructions - for instance all indicators that linked to the same selected impact or outcome
  *  `labelReport` - This should be a short label for the indicators  - less than 80 char - will be used for reporting purpose so that it displays well in a chart 
  *  `hintReport` Can be used to provide a longer description of the indicators - as well as potential green, orange, red standard threshold value for the indicator when interpreting it.. 
@@ -87,38 +85,40 @@ cf [Question Bank](https://im.unhcr.org/qb/indicators)
  *  `metadata` indicates limitation for the indicator
  *  `link` provides a link to any established official documentation on the indicator
 
-## indicator survey
+## indicator_survey
 
- *  `name`
- *  `name_survey`
+This table allows to ensure that we have all required variables (aka survey questions) to calculate the indicator:
 
-## indicator choices
+ *  `name` unique id for the `indicator`
+ *  `name_survey` unique id for the variable as defined in `survey`
 
- *  `name`
- *  `name_choices`
+## indicator_choices
 
-## indicator population
+This table allows to ensure that we have all required modalities (aka response options) for the questions used to calculate the indicator:
+
+ *  `name` unique id for the indicator
+ *  `name_choices` unique id concatenating the `list_name` and `name` from `choices` - 
+
+## indicator_population
 
 This table maps the relation one to many between one indicator and all the population group that the indicator can apply to.
 
- *  `name`
- *  `name_population`
-
-## country language
-
-This table maps the relation one to many between one country and all the languages that can be used in that country.
-
- *  `country`
- *  `language`
-
+ *  `name` unique id for the indicator
+ *  `name_population` factor -  for instance for household survey this can be either  "Refugees (REF)", "Asylum seekers (ASY)" , , "Internally displaced persons (IDP)", "Other people in need of international protection (OIP)", "Stateless Persons (STA)", "Others of concern to UNHCR (OOC)"  or "Host community (HCT)" 
 
 ## indicator_dissagregation
 
 This table maps the relation one to many between one indicator and all the potentially expected disaggregation variables (aka another indicator or a survey name) that the indicator can apply to.
 
- *  `name`
- *  `name_population`
+ *  `name` unique id for the indicator
+ *  `name_dissagregation` a factor - for instance in household survey could be among  `Age` , `Gender`, `Disability`, `Site` 
 
+## country_language
+
+This table maps the relation one to many between one country and all the languages that can be used in that country.
+
+ *  `country` country iso code alpha3  - also defined in the choices table
+ *  `language` should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - oncde defined here - this same language options should be available for `survey` and `choices`
 
 # questionnaires
 
