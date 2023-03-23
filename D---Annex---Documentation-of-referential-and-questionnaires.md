@@ -1,0 +1,103 @@
+# referential 
+
+The `referential` is the central piece of the {SurveyDesigner}. It includes the documentation of both indicators, linked questions and geographic referential. `Questionnaires` are essentially generated out of this initial object and includes one or more than one  `XlsForm`, i.e the definition of a form that can be used within multiple type of [data collection servers](https://xlsform.org/en/#tools-that-support-xlsforms)
+
+For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheet covering the different dimensions of the `referential` . 
+
+Below is a description of each worksheet within the spreadsheet. A link to an existing standard is included whenever possible.
+
+
+
+## survey 
+For the questions part, the referential will match the standard xlsform structure with additional column
+
+ *  `type` [xlsform Ref](https://xlsform.org/en/#question-types)
+ *  `name` [xlsform Ref](https://xlsform.org/en/#constraints)
+ *  `label::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `hint::Language ()` [xlsform Ref](https://xlsform.org/en/#hints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `required` [xlsform Ref](https://xlsform.org/en/#required)
+ *  `required_message::Language ()`  [xlsform Ref](https://xlsform.org/en/#required-message) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `constraint` [xlsform Ref](https://xlsform.org/en/#constraints)
+ *  `constraint_message::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `relevant` [xlsform Ref](https://xlsform.org/en/#skipping)
+ *  `appearance` [xlsform Ref](https://xlsform.org/en/#appearance)
+ *  `calculation` [xlsform Ref](https://xlsform.org/en/#calculation)
+ *  `trigger` [xlsform Ref](https://xlsform.org/en/#trigger)
+ *  `parameters` [xlsform Ref](https://xlsform.org/en/#randomize-choices)
+ *  `repeat_count` [xlsform Ref](https://xlsform.org/en/#fixed-repeat-counts)
+ *  `default` [xlsform Ref](https://xlsform.org/en/#default)
+ *  `read_only` [xlsform Ref](https://xlsform.org/en/#read-only)
+ *  `choice_filter` [xlsform Ref](https://xlsform.org/en/#cascading-selects)
+ *  `media::image` [xlsform Ref](https://xlsform.org/en/#media)
+ *  `duration`
+ *  `block` This a way to note how different questions should remain grouped together - See also https://xlsform.org/en/#grouping-questions 
+ *  `sequence`
+ *  `mode`
+ *  `chapter`
+ *  `subchapter`
+ *  `labelReport`
+ *  `hintReport`
+
+## choices
+
+Note that the geographic referential is managed under choices - it can be filtered with the 2 columns `country`&  `admin1`
+
+ *  `list_name`
+ *  `name`
+ *  `label::Language ()`
+ *  `order`
+ *  `country`
+ *  `admin1`
+
+## indicator
+
+ *  `type`
+ *  `name`
+ *  `labelReport`
+ *  `hintReport`
+ *  `chapter`
+ *  `subchapter`
+ *  `calculation`
+ *  `population`
+ *  `mode_CAPI`
+ *  `mode_CATI`
+ *  `mode_CAWI`
+ *  `metadata`
+ *  `link`
+
+## indicator survey
+
+ *  `name`
+ *  `name_survey`
+
+## indicator choices
+
+ *  `name`
+ *  `name_choices`
+
+
+# indicator mode
+
+ *  `name`
+ *  `name_mode`
+
+
+# questionnaires
+
+They represent an object with one or more than one fully compliant xlsform
+
+In order to build the `questionaires` from the referential , the survey manager will need to set up a series of filters
+
+1. select multiple indicators  
+
+2. select target population  
+
+3. select one countries  
+
+4. select data collection mode  
+
+5. indicate how many data collection waves can be organized  
+
+6. Define the settings - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet)
+
+A specific Python package - [pyxform](https://github.com/XLSForm/pyxform) can be used to validate each xlsform format. 
