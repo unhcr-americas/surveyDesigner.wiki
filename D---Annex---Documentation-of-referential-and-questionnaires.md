@@ -4,6 +4,14 @@ The `referential` is the central piece of the {SurveyDesigner}. It includes the 
 
 For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheet covering the different dimensions of the `referential` . 
 
+There might be different series of distinct referential matching very different data collection context and/or region. For instance:
+ * household survey
+ * flow monitoring
+ * key informant 
+ * monitoring 
+
+
+
 Once loaded, the referential should be searchable in a similar way than the [Question Bank](https://im.unhcr.org/qb/)
 
 Below is a description of each worksheet within the spreadsheet. A link to an existing standard is included whenever possible.
@@ -89,6 +97,12 @@ This table maps the relation one to many between one indicator and all the popul
  *  `name`
  *  `name_population`
 
+## country language
+
+This table maps the relation one to many between one country and all the languages that can be used in that country.
+
+ *  `country`
+ *  `language`
 
 
 ## indicator_dissagregation
@@ -107,18 +121,20 @@ All of the `xlsform objects` should be valid - Validation can be made using a de
 Each single `xlsform objects` should at least the combination of data collection mode and wave - for instance CATI_wave1 , CAPI_wave1,  CAPI_wave2, etc.
 
 
-In order to build the `questionaires` from the referential , the survey manager will need to set up a series of filters and include some additional information for contextualisation: 
+In order to build the `questionaires` from the referential , the survey manager will need to set up a series of filters and include some additional information for contextualization: 
 
 
-1. select target `population`  - This will filters what indicators can be calculated 
+1. select which `referential` to use 
 
-2. select multiple `indicators`  or indicators `block` - cf above definition of indicators
+2. select target `population`  - This will filters what indicators can be calculated 
 
-3. select one `country` - this wil filters the choices options accordingly
+3. select multiple `indicators`  or indicators `block` - cf above definition of indicators
 
-4. select data collection `mode`  
+4. select one `country` - this will filters the choices options accordingly as well as the languages translation
 
-5. indicate how many data collection `waves `can be organized  
+5. select data collection `mode`  
 
-6. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet)
+6. indicate how many data collection `waves `can be organized  
+
+7. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet)
  
