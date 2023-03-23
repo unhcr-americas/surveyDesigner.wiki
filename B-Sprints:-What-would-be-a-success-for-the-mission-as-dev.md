@@ -21,7 +21,7 @@ Focusing at first only on data collection mode.
 
 User: `Referential Manager` upload an xlsx file with all necessary information and all integrity check are performed
 
-User: `Survey Manager` select indicators and country -- OUTPUT -> the corresponding xlsform and a pretty print version (https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/render_prettyprint.html) is filtered and generated
+User: `Survey Manager` select indicators and country -- OUTPUT -> the corresponding xlsform and a [pretty print version](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/render_prettyprint.html) is filtered and generated
 
 ## Sprint 3 Objectives
 
