@@ -4,13 +4,13 @@ The `referential` is the central piece of the {SurveyDesigner}. It includes the 
 
 For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheet covering the different dimensions of the `referential` . 
 
-There might be different series of distinct referential matching very different data collection context and/or region. For instance:
- * household survey
- * flow monitoring
- * key informant 
- * monitoring 
+There might be different series of distinct referential matching very different data collection context and/or region (as each region comes with specific languages translation requirement to maintain..). For instance:
+ * `household_survey` - a set of indicator to be measure on stock population
+ * `flow_monitoring` - a set of indicators specific to population in transit or in the move - not planning to establish an habitual residense for more than a year
+ * `key_informant`  - a set of indicators (mostly qualitative) collected from "persons with knowledge"
+ * `beneficiary_monitoring`  - a set of indicators to be collected on regular basis from the beneficiaries of a specific programme
 
-
+For the initial prototype, we will focus on  `household_survey` in the `americas`
 
 Once loaded, the referential should be searchable in a similar way than the [Question Bank](https://im.unhcr.org/qb/)
 
@@ -22,7 +22,7 @@ Below is a description of each worksheet within the spreadsheet. A link to an ex
 For the questions part, the referential will match the standard xlsform structure with additional column
 
  *  `type` [xlsform Ref](https://xlsform.org/en/#question-types)
- *  `name` [xlsform Ref](https://xlsform.org/en/#constraints)
+ *  `name` this is the name for the variable
  *  `label::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
  *  `hint::Language ()` [xlsform Ref](https://xlsform.org/en/#hints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
  *  `required` [xlsform Ref](https://xlsform.org/en/#required)
@@ -39,8 +39,8 @@ For the questions part, the referential will match the standard xlsform structur
  *  `read_only` [xlsform Ref](https://xlsform.org/en/#read-only)
  *  `choice_filter` [xlsform Ref](https://xlsform.org/en/#cascading-selects)
  *  `media::image` [xlsform Ref](https://xlsform.org/en/#media)
- *  `contextualize`
- *  `contextualize_instruction`
+ *  `contextualize` boolean indicates if contextualizing the label is allowed  
+ *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
  *  `duration`
  *  `block` This a way to note how different questions should remain grouped together - See also https://xlsform.org/en/#grouping-questions 
  *  `sequence`
@@ -62,8 +62,8 @@ Also many reponses options should map established [classification](https://im.un
  *  `order`
  *  `country`
  *  `admin1`
- *  `contextualize`
- *  `contextualize_instruction`
+ *  `contextualize` boolean indicates if contextualizing the label is allowed  
+ *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
 
 ## indicator
 
@@ -143,4 +143,9 @@ In order to build the `questionaires` from the referential , the survey manager 
 7. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet)
 
 8. contextualize label if allowed
+
+Once finalized, a summary is generated to document the __Annual Survey Management Cycle__. 
+
+A series of xlsform files, each of them paired with their pretty-print word version, using [render_prettyprint](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/render_prettyprint.html can then be exported in order to be piloted and revised in the operation. 
+
  
