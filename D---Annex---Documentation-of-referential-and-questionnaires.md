@@ -80,6 +80,7 @@ cf [Question Bank](https://im.unhcr.org/qb/indicators)
  *  `subchapter`
  *  `calculation`
  *  `unit`
+ *  `accuracy`
  *  `mode_CAPI`
  *  `mode_CATI`
  *  `mode_CAWI`
@@ -112,6 +113,7 @@ This table maps the relation one to many between one country and all the languag
 
 
 ## indicator_dissagregation
+
 This table maps the relation one to many between one indicator and all the potentially expected disaggregation variables (aka another indicator or a survey name) that the indicator can apply to.
 
  *  `name`
@@ -140,14 +142,14 @@ In order to build the `questionaires` from the referential , the survey manager 
 
 5. select data collection `mode`  
 
-6. indicate how many data collection `waves `can be organized  
+6. indicate how many data collection `waves `can be organized. This shall be done based on the analysis of questionnaire `duration` and indicator `accuracy`  
 
 7. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet)
 
-8. contextualize label if allowed
+8. contextualize labels if allowed based on the indication from `contextualize` and `contextualize_instruction`
 
-Once finalized, a summary is generated to document the __Annual Survey Management Cycle__. 
+Once finalized, a summary is generated to document the __Annual Survey Management Cycle__. The summary can highlight the main customisation by doing a final comparison between the xlsform and the referential using [xlsform_compare](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/xlsform_compare.html) 
 
-A series of xlsform files, each of them paired with their pretty-print word version, using [render_prettyprint](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/render_prettyprint.html can then be exported in order to be piloted and revised in the operation. 
+A series of xlsform files, each of them paired with their pretty-print word version, using [render_prettyprint](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/render_prettyprint.html) can then be exported in order to be piloted and revised in the operation. 
 
  
