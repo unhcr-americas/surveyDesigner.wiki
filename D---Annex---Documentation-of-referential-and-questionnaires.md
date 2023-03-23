@@ -4,6 +4,8 @@ The `referential` is the central piece of the {SurveyDesigner}. It includes the 
 
 For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheet covering the different dimensions of the `referential` . 
 
+Once loaded, the referential should be searchable in a similar way than the [Question Bank](https://im.unhcr.org/qb/)
+
 Below is a description of each worksheet within the spreadsheet. A link to an existing standard is included whenever possible.
 
 
@@ -41,6 +43,8 @@ For the questions part, the referential will match the standard xlsform structur
 ## choices
 
 Note that the geographic referential is managed under choices - it can be filtered with the 2 columns `country`&  `admin1`
+Also many reponses options should map established [classification](https://im.unhcr.org/qb/classifications)
+
 
  *  `list_name`
  *  `name`
@@ -51,20 +55,22 @@ Note that the geographic referential is managed under choices - it can be filter
 
 ## indicator
 
+cf [Question Bank](https://im.unhcr.org/qb/indicators)
+
  *  `type`
  *  `name`
- *  `block` This a way to note how different indicators should be consistently calculated together - it will ease quick selection of multiple indictors withon one instructions - for instance all indicators that linked to the same selected impact or outcome
- *  `labelReport`
- *  `hintReport`
+ *  `block` This a way to note how different indicators should be consistently calculated together - it will ease quick selection of multiple indicators with one single instructions - for instance all indicators that linked to the same selected impact or outcome
+ *  `labelReport` - This should be a short label for the indicators  - less than 80 char - will be used for reporting purpose so that it displays well in a chart 
+ *  `hintReport` Can be used to provide a longer description of the indicators - as well as potential green, orange, red standard threshold value for the indicator when interpreting it.. 
  *  `chapter`
  *  `subchapter`
  *  `calculation`
- *  `population`
+ *  `unit`
  *  `mode_CAPI`
  *  `mode_CATI`
  *  `mode_CAWI`
- *  `metadata`
- *  `link`
+ *  `metadata` indicates limitation for the indicator
+ *  `link` provides a link to any established official documentation on the indicator
 
 ## indicator survey
 
@@ -75,6 +81,21 @@ Note that the geographic referential is managed under choices - it can be filter
 
  *  `name`
  *  `name_choices`
+
+## indicator population
+
+This table maps the relation one to many between one indicator and all the population group that the indicator can apply to.
+
+ *  `name`
+ *  `name_population`
+
+
+
+## indicator_dissagregation
+This table maps the relation one to many between one indicator and all the potentially expected disaggregation variables (aka another indicator or a survey name) that the indicator can apply to.
+
+ *  `name`
+ *  `name_population`
 
 
 # questionnaires
