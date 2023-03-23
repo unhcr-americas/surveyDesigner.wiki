@@ -39,6 +39,8 @@ For the questions part, the referential will match the standard xlsform structur
  *  `read_only` [xlsform Ref](https://xlsform.org/en/#read-only)
  *  `choice_filter` [xlsform Ref](https://xlsform.org/en/#cascading-selects)
  *  `media::image` [xlsform Ref](https://xlsform.org/en/#media)
+ *  `contextualize`
+ *  `contextualize_instruction`
  *  `duration`
  *  `block` This a way to note how different questions should remain grouped together - See also https://xlsform.org/en/#grouping-questions 
  *  `sequence`
@@ -60,6 +62,8 @@ Also many reponses options should map established [classification](https://im.un
  *  `order`
  *  `country`
  *  `admin1`
+ *  `contextualize`
+ *  `contextualize_instruction`
 
 ## indicator
 
@@ -137,4 +141,6 @@ In order to build the `questionaires` from the referential , the survey manager 
 6. indicate how many data collection `waves `can be organized  
 
 7. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet)
+
+8. contextualize label if allowed
  
