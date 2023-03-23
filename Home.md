@@ -4,7 +4,7 @@
 - Wiki to document the development: https://github.com/unhcr-americas/surveyDesigner/wiki/Home
 - Ticket Dashboard: https://github.com/unhcr-americas/surveyDesigner/projects/1
 
-## Package Architecture 
+## Architecture 
 
 You can find on this image a schema of the package based on two high level object-oriented [R6 class](https://r6.r-lib.org/articles/Introduction.html):
 
