@@ -6,7 +6,7 @@
 
 ## Package Architecture 
 
-You can find on this image a schema of the package based on two high level [R6 class](https://r6.r-lib.org/articles/Introduction.html):
+You can find on this image a schema of the package based on two high level object-oriented [R6 class](https://r6.r-lib.org/articles/Introduction.html):
 
  - [Referential](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#referential)  - this object reflects all the elements managed by the [`referential-manager`](https://github.com/unhcr-americas/surveyDesigner/wiki/What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-survey-referential-manager-at-regional-level)
 
