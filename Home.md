@@ -17,6 +17,12 @@ You can find on this image a schema of the package based on two high level objec
 
 ## Tools for project documentation
 
+### Issues / Tickets
+
+The [issues interface](https://github.com/unhcr-americas/surveyDesigner/issues) shows the content of the request and then the list of questions and answers. It also contains a full history of status changes.
+
+You can unsubscribe from emails received in an issue by changing the "Notifications" menu in the bottom right hand column of the interface.
+
 
 ### Ticket content 
 
@@ -44,11 +50,6 @@ You need to open the issue as full screen in a new tab:
 -  either CRTL + Click from the board to open in a new tab,
 -  or click a second time on the title so that the issue opens up in a new page.
 
-### Issues / Tickets
-
-The issues interface shows the content of the request and then the list of questions and answers. It also contains a full history of status changes.
-
-You can unsubscribe from emails received in an issue by changing the "Notifications" menu in the bottom right hand column of the interface.
 
 
 ### Monitoring tickets with Dashboard 
