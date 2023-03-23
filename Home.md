@@ -1,6 +1,9 @@
 ## Welcome to the surveyDesigner wiki!
 
-An app to support questionnaire design processes
+An app to support questionnaire design processes. This app is one of the 3 tools to support survey processes through Design, [Collection](https://edouard-legoupil.github.io/HighFrequencyChecks/docs/) & [Analysis](https://edouard-legoupil.github.io/kobocruncher/)
+
+[![image](https://user-images.githubusercontent.com/1789444/227365905-c2c3cf7b-4519-4033-89c2-4f81e95103e7.png)](https://excalidraw.com/#json=T5e9Cv6rDoCxZwLunuV5M,5H_4ynRxuydIQCfURRjAJQ)
+
 
 ## Entry Points
 
