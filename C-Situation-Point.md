@@ -24,12 +24,12 @@ Objectives
 
 - [X] Complete and validate "What would be a success for the mission as dev"
 - [X] Complete and validate "What would be a success for the mission as user of the app"
-- [X] Set up a meeting with future users ?
 - [X] Explain the architecture
 - [X] Define the output format of the surveys
      - What would be the best for users
      - How will they consume them ?
 - [ ] Have the xlsform ready to code
+- [ ] Set up a meeting with future users ?
 
 ## Sprint 2
 
