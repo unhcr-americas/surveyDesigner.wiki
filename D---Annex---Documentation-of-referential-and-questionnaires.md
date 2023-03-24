@@ -43,7 +43,7 @@ For the questions part, the referential will match the standard xlsform structur
  *  `block` This a way to note how different questions should remain grouped together - See also https://xlsform.org/en/#grouping-questions 
  *  `block_sequence` integer defining the sequence for the this block within the interview flow
  *  `sequence` integer defining the sequence for the variable within the block
- *  `mode` factor with possible value being  CAPI, CATI, and CAWI, which stand for Computer Assisted Personal Interviewing, Computer Assisted Telephone Interviewing, and Computer Assisted Web Interviewing. cf an explanation [here](https://www.geopoll.com/blog/capi-cati-cawi-research-methods)
+ *  `mode` factor with possible value being  ALL, CAPI, CATI, and CAWI, which stand for Computer Assisted Personal Interviewing, Computer Assisted Telephone Interviewing, and Computer Assisted Web Interviewing. cf an explanation [here](https://www.geopoll.com/blog/capi-cati-cawi-research-methods)
  *  `check` define what type, if any, of [High Frequency Check](https://edouard-legoupil.github.io/HighFrequencyChecks/docs/index.html) should be applied using this variable 
  *  `chapter` string defines a high level research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `subchapter` string defines a high level sub research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
