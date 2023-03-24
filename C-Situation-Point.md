@@ -29,7 +29,7 @@ Objectives
      - What would be the best for users
      - How will they consume them ?
 - [ ] Have the xlsform ready to code
-- [ ] Set up a meeting with future users ?
+- [ ] Set up a meeting with future users and/or share the present wiki for comments
 
 ## Sprint 2
 
