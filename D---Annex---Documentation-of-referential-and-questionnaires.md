@@ -111,12 +111,12 @@ This table maps the relation one to many between one indicator and all the popul
  *  `name` unique id for the indicator
  *  `name_population` factor -  for instance for household survey this can be either  "Refugees (REF)", "Asylum seekers (ASY)" , "Internally displaced persons (IDP)", "Other people in need of international protection (OIP)", "Stateless Persons (STA)", "Others of concern to UNHCR (OOC)"  or "Host community (HCT)" 
 
-## `indicator_dissagregation`
+## `indicator_disaggregation`
 
 This table maps the relation one to many between one indicator and all the potentially expected disaggregation variables (aka another indicator or a survey name) that the indicator can apply to.
 
  *  `name` unique id for the indicator
- *  `name_dissagregation` a factor - for instance in household survey could be among  `Age` , `Gender`, `Disability`, `Site` 
+ *  `name_disaggregation` a factor - for instance in household survey could be among  `Age` , `Gender`, `Disability`, `Site` 
 
 ## `country_language`
 
