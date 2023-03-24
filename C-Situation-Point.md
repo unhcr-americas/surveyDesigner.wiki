@@ -1,6 +1,6 @@
 ## Project Business Case
 
-Goal : A shiny application that allows you to create your own documents according to your choice of survey indicators for the international with the possibility to make choices on the region, language and others
+Goal : A shiny application that provide standards for complex surveys and allows survey managers within operation to build and contextualize their local survey management cycle through multiple data collection modes and waves
 
 ## Sprint 0  -- 08-03-2023
 
