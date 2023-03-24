@@ -16,7 +16,7 @@ Once loaded, the referential should be searchable in a similar way than the [Que
 
 Below is a description of each worksheet within the spreadsheet. A link to an existing standard is included whenever possible.
 
-## survey 
+## `survey` 
 For the questions part, the referential will match the standard xlsform structure with additional column
 
  *  `type` [xlsform Ref](https://xlsform.org/en/#question-types)
@@ -51,7 +51,7 @@ For the questions part, the referential will match the standard xlsform structur
  *  `hintReport` Can be used to provide a longer description of the variable - as well as potential green, orange, red standard threshold value for the variable when interpreting it.. - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
  * `keyword` list of associated keyword as defined in [RIDL](http://ridl.unhcr.org) - cf [schema](https://github.com/okfn/ckanext-unhcr/blob/develop/ckanext/unhcr/schemas/dataset.json#L:158:L391)
 
-## choices
+## `choices`
 
 Note that the geographic referential is managed under choices - it can be filtered with the 2 dedicated `list_name`: `country`&  `admin1`. Geographic referential name should align with the [Common Operational Dataset Pcode](https://cod.unocha.org/)
 
@@ -67,7 +67,7 @@ Also many responses options should map established [classification](https://im.u
  *  `contextualize` boolean indicates if contextualizing the label is allowed  
  *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
 
-## indicator
+## `indicator`
 
 cf [Question Bank](https://im.unhcr.org/qb/indicators)
 
@@ -90,35 +90,35 @@ cf [Question Bank](https://im.unhcr.org/qb/indicators)
  *  `link` provides a link to any established official documentation on the indicator
  * `keyword` list of associated keyword as defined in [RIDL](http://ridl.unhcr.org) - cf [schema](https://github.com/okfn/ckanext-unhcr/blob/develop/ckanext/unhcr/schemas/dataset.json#L:158:L391)
 
-## indicator_survey
+## `indicator_survey`
 
 This table allows to ensure that we have all required variables (aka survey questions) to calculate the indicator:
 
  *  `name` unique id for the `indicator`
  *  `name_survey` unique id for the variable as defined in `survey`
 
-## indicator_choices
+## `indicator_choices`
 
 This table allows to ensure that we have all required modalities (aka response options) for the questions used to calculate the indicator:
 
  *  `name` unique id for the indicator
  *  `name_choices` unique id concatenating the `list_name` and `name` from `choices` - 
 
-## indicator_population
+## `indicator_population`
 
 This table maps the relation one to many between one indicator and all the population group that the indicator can apply to.
 
  *  `name` unique id for the indicator
  *  `name_population` factor -  for instance for household survey this can be either  "Refugees (REF)", "Asylum seekers (ASY)" , "Internally displaced persons (IDP)", "Other people in need of international protection (OIP)", "Stateless Persons (STA)", "Others of concern to UNHCR (OOC)"  or "Host community (HCT)" 
 
-## indicator_dissagregation
+## `indicator_dissagregation`
 
 This table maps the relation one to many between one indicator and all the potentially expected disaggregation variables (aka another indicator or a survey name) that the indicator can apply to.
 
  *  `name` unique id for the indicator
  *  `name_dissagregation` a factor - for instance in household survey could be among  `Age` , `Gender`, `Disability`, `Site` 
 
-## country_language
+## `country_language`
 
 This table maps the relation one to many between one country and all the languages that can be used in that country.
 
@@ -153,7 +153,7 @@ In order to build the `questionnaires` from the referential , the survey manager
 
 8. contextualize labels if allowed based on the indication from `contextualize` and `contextualize_instruction`
 
-Once finalized, a summary is generated to document the __Annual Survey Management Cycle__. The summary can highlight the main customisation by doing a final comparison between the xlsform and the referential using [xlsform_compare](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/xlsform_compare.html) 
+Once finalized, a summary is generated to document the __Annual Survey Management Cycle__. The summary can highlight the main customization by doing a final comparison between the xlsform and the referential using [xlsform_compare](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/xlsform_compare.html) 
 
 A series of xlsform files, each of them paired with their pretty-print word version, using [render_prettyprint](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/render_prettyprint.html) can then be exported in order to be piloted and revised in the operation. 
 
