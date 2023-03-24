@@ -1,4 +1,4 @@
-# referential 
+# `referential` 
 
 The `referential` is the central piece of the {SurveyDesigner}. It includes the documentation of both indicators, linked questions and geographic referential. `Questionnaires` are essentially generated out of this initial object and includes one or more than one  `XlsForm`, i.e the definition of a form that can be used within [multiple types of data collection servers](https://xlsform.org/en/#tools-that-support-xlsforms)
 
@@ -73,9 +73,11 @@ cf [Question Bank](https://im.unhcr.org/qb/indicators)
 
  *  `type` should be either `select_one` or `numeric`
  *  `name` unique id for the indicator - __defined as a standard global codebook__
- *  `block` This a way to note how different indicators should be consistently calculated together - it will ease quick selection of multiple indicators with one single instructions - for instance all indicators that linked to the same selected impact or outcome
  *  `labelReport` - This should be a short label for the indicators  - less than 80 char - will be used for reporting purpose so that it displays well in a chart  - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `hintReport` Can be used to provide a longer description of the indicators - as well as potential green, orange, red standard threshold value for the indicator when interpreting it..  - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
+ *  `auxiliary` boolean define if this an auxiliary indicator - meaning an intermediate calculation done to build the final indicators 
+ *  `sequence`  integer - use to define an order - important to ensure that auxiliary variables are created first in order to calculate the final indicators
+ *  `block` This a way to note how different indicators should be consistently calculated together - it will ease quick selection of multiple indicators with one single instructions - for instance all indicators that linked to the same selected impact or outcome
  *  `chapter` string defines a high level research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `subchapter` string defines a high level sub research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `calculation` R statement used to create the indicator based on the __standard global codebook__ and assuming that the data object that will be build from the dataset exported from kobo is a [kobcrunhcer datalist](https://edouard-legoupil.github.io/kobocruncher/reference/kobo_data.html)
@@ -123,7 +125,7 @@ This table maps the relation one to many between one country and all the languag
  *  `country` country iso code alpha3  - also defined in the choices table
  *  `language` should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - oncde defined here - this same language options should be available for `survey` and `choices`
 
-# questionnaires
+# `questionnaires`
 
 They represent an object with one or more than one fully compliant `xlsform objects`, created out of the referential.
 
@@ -132,14 +134,14 @@ All of the `xlsform objects` should be valid - Validation can be made using a de
 Each single `xlsform objects` should at least the combination of data collection mode and wave - for instance CATI_wave1 , CAPI_wave1,  CAPI_wave2, etc.
 
 
-In order to build the `questionaires` from the referential , the survey manager will need to set up a series of filters and include some additional information for contextualization: 
+In order to build the `questionnaires` from the referential , the survey manager will need to set up a series of filters and include some additional information for contextualization: 
 
 
 1. select which `referential` to use 
 
 2. select target `population`  - This will filters what indicators can be calculated 
 
-3. select multiple `indicators`  or indicators `block` - cf above definition of indicators
+3. select multiple `indicators`  or indicators `block` - cf above definition of indicators - this will select only from non - `auxiliary` indicators
 
 4. select one `country` - this will filters the choices options accordingly as well as the languages translation
 
