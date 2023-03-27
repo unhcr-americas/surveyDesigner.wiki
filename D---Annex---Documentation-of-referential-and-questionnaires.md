@@ -2,9 +2,9 @@
 
 The `referential` is the central piece of the {SurveyDesigner}. It includes the documentation of both indicators, linked questions and geographic referential. `Questionnaires` are essentially generated out of this initial object and includes one or more than one  `XlsForm`, i.e the definition of a form that can be used within [multiple types of data collection servers](https://xlsform.org/en/#tools-that-support-xlsforms)
 
-For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheet covering the different dimensions of the `referential` . 
+For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheets. Each spreadsheet would cover different `context` of the `referential` . 
 
-There might be different series of distinct referentials, each matching very different data collection context and/or region (as each region comes with specific languages translation requirement to maintain..). For instance:
+There might be different series of distinct `referential`, each matching very different data collection methodology (type of sampling, representativeness of the person interviewed) and/or region (as each region comes with specific languages translation requirement to maintain..). For instance:
  * `household_survey` - a set of indicator to be measure on stock population
  * `flow_monitoring` - a set of indicators specific to population in transit or in the move - not planning to establish an habitual residence for more than a year
  * `key_informant`  - a set of indicators (mostly qualitative) collected from "persons with knowledge"
@@ -69,6 +69,7 @@ Also many responses options should map established [classification](https://im.u
 
 ## `indicator`
 
+indicators represent variables that are calculated from the variables directly collected. indicators can be the final metrics used for analysis or be simply auxiliary, meaning used fro disaggregation 
 cf [Question Bank](https://im.unhcr.org/qb/indicators)
 
  *  `type` should be either `select_one` or `numeric`
@@ -141,7 +142,7 @@ In order to build the `questionnaires` from the referential , the survey manager
 
 2. select target `population`  - This will filters what indicators can be calculated 
 
-3. select multiple `indicators`  or indicators `block` - cf above definition of indicators - this will select only from non - `auxiliary` indicators
+3. select `concept` and then linked multiple `indicators`  or indicators `block` - cf above definition of indicators - this will select only from non - `auxiliary` indicators
 
 4. select one `country` - this will filters the choices options accordingly as well as the languages translation
 
@@ -153,7 +154,13 @@ In order to build the `questionnaires` from the referential , the survey manager
 
 8. contextualize labels if allowed based on the indication from `contextualize` and `contextualize_instruction`
 
-Once finalized, a summary is generated to document the __Annual Survey Management Cycle__. The summary can highlight the main customization by doing a final comparison between the xlsform and the referential using [xlsform_compare](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/xlsform_compare.html) 
+9. Add operation specific ad-hoc questions
+
+10. Adjust the defaults `block_sequence`
+
+11. Submit a `referential patch`  to the referential manager so that the source referential can be potentially adjusted - (maybe to be managed as github issue...?)
+
+Once finalized, a  summary is generated to document the __Annual Survey Management Cycle__. The summary can highlight the main customization by doing a final comparison between the xlsform and the referential using [xlsform_compare](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/xlsform_compare.html) 
 
 A series of xlsform files, each of them paired with their pretty-print word version, using [render_prettyprint](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/render_prettyprint.html) can then be exported in order to be piloted and revised in the operation. 
 
