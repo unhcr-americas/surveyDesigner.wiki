@@ -49,7 +49,7 @@ For the questions part, the referential will match the standard xlsform structur
  *  `subchapter` string defines a high level sub research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `labelReport` - This should be a short label for the variable  - less than 80 char - will be used for reporting purpose so that it displays well in a chart - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `hintReport` Can be used to provide a longer description of the variable - as well as potential green, orange, red standard threshold value for the variable when interpreting it.. - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
- * `keyword` list of associated keyword as defined in [RIDL](http://ridl.unhcr.org) - cf [schema](https://github.com/okfn/ckanext-unhcr/blob/develop/ckanext/unhcr/schemas/dataset.json#L:158:L391)
+ * `keyword` list of associated keyword as defined in [RIDL](http://ridl.unhcr.org) - cf [schema](https://github.com/okfn/ckanext-unhcr/blob/develop/ckanext/unhcr/schemas/dataset.json#L158:L391)
 
 ## `choices`
 
@@ -89,7 +89,7 @@ cf [Question Bank](https://im.unhcr.org/qb/indicators)
  *  `mode_CAWI` bolean indicates if the indicator can be collected with CAWI - Computer Assisted Web Interviewing - then requires that there's an entry in `choices[["mode"]]` with this specific mode 
  *  `metadata` indicates limitation for the indicator - this provides in-depth documentation on the indicator concept and methodology
  *  `link` provides a link to any established official documentation on the indicator
- * `keyword` list of associated keyword as defined in [RIDL](http://ridl.unhcr.org) - cf [schema](https://github.com/okfn/ckanext-unhcr/blob/develop/ckanext/unhcr/schemas/dataset.json#L:158:L391)
+ * `keyword` list of associated keyword as defined in [RIDL](http://ridl.unhcr.org) - cf [schema](https://github.com/okfn/ckanext-unhcr/blob/develop/ckanext/unhcr/schemas/dataset.json#L158:L391)
 
 ## `indicator_survey`
 
