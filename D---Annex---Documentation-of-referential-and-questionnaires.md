@@ -24,9 +24,9 @@ For the questions part, the referential will match the standard xlsform structur
  *  `label::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
  *  `hint::Language ()` [xlsform Ref](https://xlsform.org/en/#hints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
  *  `required` [xlsform Ref](https://xlsform.org/en/#required)
- *  `required_message::Language ()`  [xlsform Ref](https://xlsform.org/en/#required-message) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `required_message::Language ()`  [xlsform Ref](https://xlsform.org/en/#required-message) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many languages as needed
  *  `constraint` [xlsform Ref](https://xlsform.org/en/#constraints)
- *  `constraint_message::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `constraint_message::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many languages as needed
  *  `relevant` [xlsform Ref](https://xlsform.org/en/#skipping)
  *  `appearance` [xlsform Ref](https://xlsform.org/en/#appearance)
  *  `calculation` [xlsform Ref](https://xlsform.org/en/#calculation)
@@ -60,7 +60,7 @@ Also many responses options should map established [classification](https://im.u
 
  *  `list_name` this should be referenced within `type` when type starts with `select_one` or `select_multiple`
  *  `name` unique id for the modality - __defined as a standard global codebook__
- *  `label::Language ()`
+ *  `label::Language ()` - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many languages as needed
  *  `order` integer  - if null the variable is not considered as ordinal -   used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
  *  `country` - can be used to define modalities option that would be used only for a specific country
  *  `labelReport` - This should be a short label for the modality  - less than 40 char - will be used for reporting purpose so that it displays well in a chart - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
@@ -124,7 +124,7 @@ This table maps the relation one to many between one indicator and all the poten
 This table maps the relation one to many between one country and all the languages that can be used in that country.
 
  *  `country` country iso code alpha3  - also defined in the choices table
- *  `language` should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - oncde defined here - this same language options should be available for `survey` and `choices`
+ *  `language` should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - once defined here - this same language options should be available for `survey` and `choices`
 
 # `questionnaires`
 
