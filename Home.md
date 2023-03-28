@@ -15,7 +15,7 @@ Those components relies on a minimized __technology stack__ that includes:
 - Project Scope: https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app
 - Project documentation: https://unhcr-americas.github.io/surveyDesigner
 - Wiki to document the development: https://github.com/unhcr-americas/surveyDesigner/wiki/Home
-- Ticket Dashboard: https://github.com/unhcr-americas/surveyDesigner/projects/1
+- Ticket Dashboard: https://github.com/orgs/unhcr-americas/projects/1
 
 ## Architecture 
 
