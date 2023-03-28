@@ -12,7 +12,7 @@ There might be different series of distinct `referential`, each matching very di
 
 For the initial prototype, we will focus on  `household_survey` in the `americas`. Though the business logic should work independently from the type of `referential`, making the application re-usable and adaptable in multiple contexts and potentially different organizations.
 
-Once loaded, the referential should be searchable in a similar way than the [Question Bank](https://im.unhcr.org/qb/)
+Once loaded, the referential should be searchable in a similar way than the [International Household Survey Question Bank](http://www.ihsn.org/node/522) (see also [UNHCR Question Bank node](https://im.unhcr.org/qb/)) but with a "ready to use" solution for the design of survey instruments (i.e. already adapted to the specific implementation context).
 
 Below is a description of each worksheet within the spreadsheet. A link to an existing standard is included whenever possible.
 
