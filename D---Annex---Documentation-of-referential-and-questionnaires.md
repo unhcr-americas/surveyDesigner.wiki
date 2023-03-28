@@ -117,7 +117,7 @@ This table maps the relation one to many between one indicator and all the popul
 This table maps the relation one to many between one indicator and all the potentially expected disaggregation variables (aka another indicator or a survey name) that the indicator can apply to.
 
  *  `name` unique id for the indicator
- *  `name_disaggregation` a factor - for instance in household survey could be among  `Age` , `Gender`, `Disability`, `Site` 
+ *  `name_disaggregation` reference either an `indicator` or directly a variable from `survey`. Should be a factor - for instance in household survey could be among  `Age` , `Gender`, `Disability`, `Site` 
 
 ## `country_language`
 
