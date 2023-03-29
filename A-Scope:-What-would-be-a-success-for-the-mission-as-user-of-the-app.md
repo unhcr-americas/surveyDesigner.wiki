@@ -30,4 +30,8 @@ The survey referential manager at Regional Level  will mostly benefit from a too
 
 [![image](https://user-images.githubusercontent.com/1789444/226971453-e1544401-2eb0-4633-8115-22d7d0353a5f.png)](https://excalidraw.com/#json=Lm1M4-AHJN4Dn4-HUiFBs,oaBK5ouCCsHGoj1Wjy4dnQ)
 
+
+## For the Global Survey Coordinator
+
+https://excalidraw.com/#json=UNkHZSDyRitHPo1aJimZj,JtuySwFXHvdknMUV6S9AoA
  
