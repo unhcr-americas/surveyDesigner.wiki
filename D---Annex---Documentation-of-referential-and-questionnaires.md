@@ -25,9 +25,9 @@ For the questions part, the referential will match the standard xlsform structur
  *  `label::English (en)`   - This is the master version for the label - defined in English - The labels can be contextualized for each country based on predefined instructions
  *  `hint::English (en)` [xlsform Ref](https://xlsform.org/en/#hints) - This is the master version for the hint label - defined in English
  *  `required` [xlsform Ref](https://xlsform.org/en/#required)
- *  `required_message::Language ()`  [xlsform Ref](https://xlsform.org/en/#required-message) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many languages as needed
+ *  `required_message::English (en)`  [xlsform Ref](https://xlsform.org/en/#required-message) - defined in English - The labels can be contextualized for each country based on predefined instructions
  *  `constraint` [xlsform Ref](https://xlsform.org/en/#constraints)
- *  `constraint_message::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many languages as needed
+ *  `constraint_message::English (en)` [xlsform Ref](https://xlsform.org/en/#constraints) defined in English - The labels can be contextualized for each country based on predefined instructions
  *  `relevant` [xlsform Ref](https://xlsform.org/en/#skipping)
  *  `appearance` [xlsform Ref](https://xlsform.org/en/#appearance)
  *  `calculation` [xlsform Ref](https://xlsform.org/en/#calculation)
@@ -129,21 +129,28 @@ A context reflects the implementation of the referential within a specific count
 
 This table maps the relation one to many between one country and all the languages that can be used in that country.
 
+ *  `region` tag the region associated with the country - used to identify the relevant Regional Survey Support 
  *  `country` country iso code alpha3  - also defined in the choices table
  *  `language` should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - once defined here - this same language options should be available for `survey` and `choices`
 
 
 ## `country_survey`
+Once language requirement have been defined for each country - then it should be contextualized, in line with Global Recommendations, and through a dialog between the  relevant Regional Survey Support and the Operation Survey Focal Point
 
+ * `country` country iso code alpha3  - also defined in the choices table
  * `name`
  * `language` the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
  *  `label`    
  *  `hint`   
- *  `constraint` 
+ *  `required_message` 
+ *  `constraint_message` 
  *  `contextualization_note` 
 
-## `country_choice`
+## `country_choice` 
 
+Once language requirement have been defined for each country - then it should be contextualized, in line with Global Recommendations, and through a dialog between the  relevant Regional Survey Support and the Operation Survey Focal Point
+
+ * `country` country iso code alpha3  - also defined in the choices table
  * `list_name`
  * `name`
  * `language` the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
