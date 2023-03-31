@@ -1,16 +1,17 @@
 # `referential` 
 
-The `referential` is the central piece of the {SurveyDesigner}. It includes the documentation of both indicators, linked questions and geographic referential. `Questionnaires` are essentially generated out of this initial object and includes one or more than one  `XlsForm`, i.e the definition of a form that can be used within [multiple types of data collection servers](https://xlsform.org/en/#tools-that-support-xlsforms)
+The `referential` is the central piece of the {SurveyDesigner}. It is centrally managed to preserve its integrity and includes the documentation of both indicators, linked questions and geographic referential. 
+The `referential`  is then translated into different `context` for each country. This encompasses the adjustement of labels for both questions and modalities. A context can also includes ad-hoc questions and indicators. 
 
-For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheets. Each spreadsheet would cover different `context` of the `referential` . 
+`Questionnaires` are essentially generated out of the `context` matching the country and includes one or more than one  `XlsForm`, i.e the definition of a form that can be used within [multiple types of data collection servers](https://xlsform.org/en/#tools-that-support-xlsforms)
 
-There might be different series of distinct `referential`, each matching very different data collection methodology (type of sampling, representativeness of the person interviewed) and/or region (as each region comes with specific languages translation requirement to maintain..). For instance:
+For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheets. Each spreadsheet would cover different referential use cases. Indeed, there might be different series of distinct `referential`, each matching very different data collection methodology (type of sampling, representativeness of the person interviewed). For instance:
  * `household_survey` - a set of indicator to be measure on stock population
  * `flow_monitoring` - a set of indicators specific to population in transit or in the move - not planning to establish an habitual residence for more than a year
  * `key_informant`  - a set of indicators (mostly qualitative) collected from "persons with knowledge"
  * `beneficiary_monitoring`  - a set of indicators to be collected on regular basis from the beneficiaries of a specific programme
 
-For the initial prototype, we will focus on  `household_survey` in the `americas`. Though the business logic should work independently from the type of `referential`, making the application re-usable and adaptable in multiple contexts and potentially different organizations.
+For the initial prototype, we will focus on  `household_survey`. Though the business logic should work independently from the type of `referential`, making the application re-usable and adaptable in multiple contexts and potentially different organizations.
 
 Once loaded, the referential should be searchable in a similar way than the [International Household Survey Question Bank](http://www.ihsn.org/node/522) (see also [UNHCR Question Bank node](https://im.unhcr.org/qb/)) but with a "ready to use" solution for the design of survey instruments (i.e. already adapted to the specific implementation context).
 
@@ -21,8 +22,8 @@ For the questions part, the referential will match the standard xlsform structur
 
  *  `type` [xlsform Ref](https://xlsform.org/en/#question-types)
  *  `name` unique id for the variable - __defined as a standard global codebook__
- *  `label::Language ()` [xlsform Ref](https://xlsform.org/en/#constraints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
- *  `hint::Language ()` [xlsform Ref](https://xlsform.org/en/#hints) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `label::English (en)`   - This is the master version for the label - defined in English - The labels can be contextualized for each country based on predefined instructions
+ *  `hint::English (en)` [xlsform Ref](https://xlsform.org/en/#hints) - This is the master version for the hint label - defined in English
  *  `required` [xlsform Ref](https://xlsform.org/en/#required)
  *  `required_message::Language ()`  [xlsform Ref](https://xlsform.org/en/#required-message) - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many languages as needed
  *  `constraint` [xlsform Ref](https://xlsform.org/en/#constraints)
@@ -60,7 +61,7 @@ Also many responses options should map established [classification](https://im.u
 
  *  `list_name` this should be referenced within `type` when type starts with `select_one` or `select_multiple`
  *  `name` unique id for the modality - __defined as a standard global codebook__
- *  `label::Language ()` - the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many languages as needed
+ *  `label::English (en)` - This is the master version for the label - defined in English - The labels can be contextualized for each country based on predefined instructions
  *  `order` integer  - if null the variable is not considered as ordinal -   used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
  *  `country` - can be used to define modalities option that would be used only for a specific country
  *  `labelReport` - This should be a short label for the modality  - less than 40 char - will be used for reporting purpose so that it displays well in a chart - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
@@ -119,12 +120,35 @@ This table maps the relation one to many between one indicator and all the poten
  *  `name` unique id for the indicator
  *  `name_disaggregation` reference either an `indicator` or directly a variable from `survey`. Should be a factor - for instance in household survey could be among  `Age` , `Gender`, `Disability`, `Site` 
 
+
+# `context`
+
+A context reflects the implementation of the referential within a specific country or operation. context are expected to enforce full data integrity with the main `referential`, meaning that all centrally defined indicators should have their corresponding survey questions and response available in all `context`
+
 ## `country_language`
 
 This table maps the relation one to many between one country and all the languages that can be used in that country.
 
  *  `country` country iso code alpha3  - also defined in the choices table
  *  `language` should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - once defined here - this same language options should be available for `survey` and `choices`
+
+
+## `country_survey`
+
+ * `name`
+ * `language` the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `label`    
+ *  `hint`   
+ *  `constraint` 
+ *  `contextualization_note` 
+
+## `country_choice`
+
+ * `list_name`
+ * `name`
+ * `language` the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
+ *  `label`    
+ *  `contextualization_note` 
 
 # `questionnaires`
 
@@ -144,7 +168,7 @@ In order to build the `questionnaires` from the referential , the survey manager
 
 3. select `concept` and then linked multiple `indicators`  or indicators `block` - cf above definition of indicators - this will select only from non - `auxiliary` indicators
 
-4. select one `country` - this will filters the choices options accordingly as well as the languages translation
+4. select one `country` - this will filter the `context` the choices options accordingly as well as the languages translation
 
 5. select data collection `mode`  
 
