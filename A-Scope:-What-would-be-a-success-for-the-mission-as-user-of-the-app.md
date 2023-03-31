@@ -22,14 +22,27 @@ This involves the collaborative work between the:
 
 ## For the Operation Survey Focal Point
 
-The Operation Survey Focal Point will mostly benefit from a tool to manage the __Annual Survey Management Cycle__ so that resources allocation can be optimized. The objective for this role is to create [`questionnaires`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires)
+The Operation Survey Focal Point will mostly benefit from a tool to manage the __Annual Survey Management Cycle__ so that resources allocation can be optimized. 
+
+The objective for this role is to create [`questionnaires`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires). 
+
 
 [![image](https://user-images.githubusercontent.com/1789444/226973633-60254a0f-18f7-49d1-b3cc-af0fd93af634.png)](https://excalidraw.com/#json=iHntfQg6XEo8GtlS7dYj8,7ldRbELaTDIZuPp_u6rHyw)
 
 
 ##  For the Regional Survey Support 
 
-The Regional Survey Support will mostly benefit from a tool to pro-actively enforce __Quality Assurance__ for Survey Data Collection. The objective for this role is to maintain [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context)
+The Regional Survey Support will mostly benefit from a tool to pro-actively enforce __Quality Assurance__ for Survey Data Collection. The objective for this role is to maintain [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context). Context are the Declension of the root referential. 
+
+Typically, the regional survey support, working together with the Operation Survey Focal Point, will:
+
+  1. Define an initial mapping between a country and one or more languages
+
+  2. Adjust the labels for all _contextualize-able_ questions and response for all the languages defined in the initial mapping based on the indication from `contextualize` and `contextualize_instruction`  
+
+  3. Add Operation specific ad-hoc questions - ensuring that they are not already covered by standard questions from the referential
+ 
+  4. Submit a `referential patch`  to the Global Survey Coordinator so that the source referential can be potentially adjusted
 
 [![image](https://user-images.githubusercontent.com/1789444/229204893-76c75d97-6439-49b3-9dd0-6aa0ff4cec0d.png)](https://excalidraw.com/#json=Zw4DPox1mZSiBuTvJ-Iwk,g2sITYbGgczWl3_DA_8zQw)
 
@@ -37,6 +50,14 @@ The Regional Survey Support will mostly benefit from a tool to pro-actively enfo
 
 The global survey coordinator will benefit from a tools to disseminate standards to all operations through the regional survey support and to retrieve implementation feedback - adjustment, new indicators, etc.. The objective for this role is to maintain [`referential`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#referential)
 
+
+The referential: 
+ 
+ * is managed in a single language `English (en)`. Specific translations are managed within  `context` .
+
+ * creates the single source of integrity check for all questionnaires (i.e relation between indicators, questions and response).
+
+ * can be revised on regular basis based on patches created by the comparisons between all context and the referential (revising the master label, the contextualization instructions, adding new questions...) and includes a version control capacity
 
 [![image](https://user-images.githubusercontent.com/1789444/229204331-56ca0f4e-fb54-44bd-bdc1-57c807dea46d.png)](https://excalidraw.com/#json=TS9ovWM2ZdLWPBd-prEJc,_7U_w7bWT4FnPrT_a2xbSA)
 
