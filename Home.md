@@ -27,7 +27,9 @@ You can find on this image a schema of the package based on two high level objec
 
  - [questionnaires](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires)  - this object reflects all the elements managed by the [`survey-focal-point`](https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-operation-survey-focal-point). It transforms the context into one or more than one data collection specific questionnaires (i.e. specific wave plus data collection mode)
 
-[![image](https://user-images.githubusercontent.com/1789444/229218825-ba7c48ac-9d82-4ad0-b4a0-7c782fb5a11a.png)](https://excalidraw.com/#json=Dt26AJRbhyR6e8WIzNBiJ,WuXG-1GLzYIScASKUJGP9g)
+
+[![image](https://user-images.githubusercontent.com/1789444/229226649-9e169006-fba4-42c0-becd-186f930f84d6.png)](https://excalidraw.com/#json=uqrLfAlxZw2bOyf6kR_Qo,PzDa2eUaPOKpngkjWwGBZQ)
+
 
 ## Tools for project documentation
 
