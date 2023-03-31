@@ -21,7 +21,7 @@ Those components relies on a minimized __technology stack__ that includes:
 
 You can find on this image a schema of the package based on two high level object-oriented [R6 class](https://r6.r-lib.org/articles/Introduction.html):
 
- - [referential](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#referential)  - this object reflects all the elements managed by the [`global-survey-coordinato`](https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-global-survey-coordinator)
+ - [referential](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#referential)  - this object reflects all the elements managed by the [`global-survey-coordinator`](https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-global-survey-coordinator)
 
  - [context](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context)  - this object reflects all the contextualization suported by the [`regional-survey-support`](https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-regional-survey-support). It reflects the referential based on requirement for each country 
 
