@@ -11,11 +11,11 @@ The success is based on the implementation of two user stories which are linked 
 
 This involves the collaborative work between the:
 
-*  __Global Survey Coordinator__ that creates standard codebook both for indicators, survey questions and contextualization recommendations 
+ 1.  __Global Survey Coordinator__ that creates standard codebook both for indicators, survey questions and contextualization recommendations 
 
-*  __Regional Survey Support__ that help in the effective contextualization and validation of the questionnaires used in operations to ensure that they follow standard codebook and good practices. 
+ 2.  __Regional Survey Support__ that help in the effective contextualization and validation of the questionnaires used in operations to ensure that they follow standard codebook and good practices. 
 
-*  __Operation Survey Focal Point__ that has to organize data collection over multiple data collection waves and modes in order to generates standard indicators 
+ 3.  __Operation Survey Focal Point__ that has to organize data collection over multiple data collection waves and modes in order to generates standard indicators 
 
 
 
