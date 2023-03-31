@@ -5,7 +5,14 @@ The `referential`  is then translated into different `context` for each country.
 
 `Questionnaires` are essentially generated out of the `context` matching the country and includes one or more than one  `XlsForm`, i.e the definition of a form that can be used within [multiple types of data collection servers](https://xlsform.org/en/#tools-that-support-xlsforms)
 
-For convenience, it suggested that `referential`  are managed as `.xlsx` file with different spreadsheets. Each spreadsheet would cover different referential use cases. Indeed, there might be different series of distinct `referential`, each matching very different data collection methodology (type of sampling, representativeness of the person interviewed). For instance:
+## `referential_type` 
+ Indeed, there might be different series of distinct `referential`, each matching very different data collection methodology (type of sampling, representativeness of the person interviewed). 
+
+ *  `referential_id`
+ *  `type`
+ *  `description`
+
+For instance:
  * `household_survey` - a set of indicator to be measure on stock population
  * `flow_monitoring` - a set of indicators specific to population in transit or in the move - not planning to establish an habitual residence for more than a year
  * `key_informant`  - a set of indicators (mostly qualitative) collected from "persons with knowledge"
@@ -20,6 +27,7 @@ Below is a description of each worksheet within the spreadsheet. A link to an ex
 ## `survey` 
 For the questions part, the referential will match the standard xlsform structure with additional column
 
+ *  `referential_id`   
  *  `type` [xlsform Ref](https://xlsform.org/en/#question-types)
  *  `name` unique id for the variable - __defined as a standard global codebook__
  *  `label::English (en)`   - This is the master version for the label - defined in English - The labels can be contextualized for each country based on predefined instructions
@@ -54,11 +62,11 @@ For the questions part, the referential will match the standard xlsform structur
 
 ## `choices`
 
-Note that the geographic referential is managed under choices - it can be filtered with the 2 dedicated `list_name`: `country`&  `admin1`. Geographic referential name should align with the [Common Operational Dataset Pcode](https://cod.unocha.org/)
 
 Also many responses options should map established [classification](https://im.unhcr.org/qb/classifications)
 
 
+ *  `referential_id`
  *  `list_name` this should be referenced within `type` when type starts with `select_one` or `select_multiple`
  *  `name` unique id for the modality - __defined as a standard global codebook__
  *  `label::English (en)` - This is the master version for the label - defined in English - The labels can be contextualized for each country based on predefined instructions
@@ -73,6 +81,7 @@ Also many responses options should map established [classification](https://im.u
 indicators represent variables that are calculated from the variables directly collected. indicators can be the final metrics used for analysis or be simply auxiliary, meaning used fro disaggregation 
 cf [Question Bank](https://im.unhcr.org/qb/indicators)
 
+ *  `referential_id`
  *  `type` should be either `select_one` or `numeric`
  *  `name` unique id for the indicator - __defined as a standard global codebook__
  *  `labelReport` - This should be a short label for the indicators  - less than 80 char - will be used for reporting purpose so that it displays well in a chart  - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
@@ -96,6 +105,7 @@ cf [Question Bank](https://im.unhcr.org/qb/indicators)
 
 This table allows to ensure that we have all required variables (aka survey questions) to calculate the indicator:
 
+ *  `referential_id`
  *  `name` unique id for the `indicator`
  *  `name_survey` unique id for the variable as defined in `survey`
 
@@ -103,6 +113,7 @@ This table allows to ensure that we have all required variables (aka survey ques
 
 This table allows to ensure that we have all required modalities (aka response options) for the questions used to calculate the indicator:
 
+ *  `referential_id`
  *  `name` unique id for the indicator
  *  `name_choices` unique id concatenating the `list_name` and `name` from `choices` - 
 
@@ -110,6 +121,7 @@ This table allows to ensure that we have all required modalities (aka response o
 
 This table maps the relation one to many between one indicator and all the population group that the indicator can apply to.
 
+ *  `referential_id`
  *  `name` unique id for the indicator
  *  `name_population` factor -  for instance for household survey this can be either  "Refugees (REF)", "Asylum seekers (ASY)" , "Internally displaced persons (IDP)", "Other people in need of international protection (OIP)", "Stateless Persons (STA)", "Others of concern to UNHCR (OOC)"  or "Host community (HCT)" 
 
@@ -117,6 +129,7 @@ This table maps the relation one to many between one indicator and all the popul
 
 This table maps the relation one to many between one indicator and all the potentially expected disaggregation variables (aka another indicator or a survey name) that the indicator can apply to.
 
+ *  `referential_id`
  *  `name` unique id for the indicator
  *  `name_disaggregation` reference either an `indicator` or directly a variable from `survey`. Should be a factor - for instance in household survey could be among  `Age` , `Gender`, `Disability`, `Site` 
 
@@ -125,19 +138,25 @@ This table maps the relation one to many between one indicator and all the poten
 
 A context reflects the implementation of the referential within a specific country or operation. context are expected to enforce full data integrity with the main `referential`, meaning that all centrally defined indicators should have their corresponding survey questions and response available in all `context`
 
-## `country_language`
+## `context_geography`
 
-This table maps the relation one to many between one country and all the languages that can be used in that country.
-
+ *  `context_id` 
  *  `region` tag the region associated with the country - used to identify the relevant Regional Survey Support 
  *  `country` country iso code alpha3  - also defined in the choices table
+ *  `geo` additional geographic_id
+
+## `context_language`
+
+This table maps the relation one to many between one country and all the languages that can be used in that context.
+
+ *  `context_id` 
  *  `language` should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - once defined here - this same language options should be available for `survey` and `choices`
 
 
-## `country_survey`
+## `context_survey`
 Once language requirement have been defined for each country - then it should be contextualized, in line with Global Recommendations, and through a dialog between the  relevant Regional Survey Support and the Operation Survey Focal Point
 
- * `country` country iso code alpha3  - also defined in the choices table
+ * `context_id` 
  * `name`
  * `language` the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
  *  `label`    
@@ -146,11 +165,13 @@ Once language requirement have been defined for each country - then it should be
  *  `constraint_message` 
  *  `contextualization_note` 
 
-## `country_choice` 
+## `context_choice` 
 
-Once language requirement have been defined for each country - then it should be contextualized, in line with Global Recommendations, and through a dialog between the  relevant Regional Survey Support and the Operation Survey Focal Point
+Once language requirement have been defined for each context - then it should be contextualized, in line with Global Recommendations, and through a dialog between the  relevant Regional Survey Support and the Operation Survey Focal Point.
 
- * `country` country iso code alpha3  - also defined in the choices table
+Note that the geographic referential is managed under choices - it can be filtered with the 2 dedicated `list_name`: `country`&  `admin1`. Geographic referential name should align with the [Common Operational Dataset Pcode](https://cod.unocha.org/)
+
+ * `context_id` 
  * `list_name`
  * `name`
  * `language` the suffix indicates the [language](https://xlsform.org/en/#multiple-language-support) and should comply with [language referential from Internet Assigned Numbers Authority (IANA) ](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) - this column can be repeated for as many language as needed
