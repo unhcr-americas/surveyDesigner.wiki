@@ -32,7 +32,7 @@ The objective for this role is to create [`questionnaires`](https://github.com/u
 
 ##  For the Regional Survey Support 
 
-The Regional Survey Support will mostly benefit from a tool to pro-actively enforce __Quality Assurance__ for Survey Data Collection. The objective for this role is to maintain [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context). Context are the Declension of the root referential. 
+The Regional Survey Support will mostly benefit from a tool to pro-actively enforce __Quality Assurance__ for Survey Data Collection. The objective for this role is to maintain [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context). Context are declensions of the _root_ referential. 
 
 Typically, the regional survey support, working together with the Operation Survey Focal Point, will:
 
