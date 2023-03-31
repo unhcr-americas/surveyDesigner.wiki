@@ -173,7 +173,7 @@ In order to build the `questionnaires` from the referential , the survey manager
 
 2. select target `population`  - This will filters what indicators can be calculated 
 
-3. select `concept` and then linked multiple `indicators`  or indicators `block` - cf above definition of indicators - this will select only from non - `auxiliary` indicators
+3. select `topic` and then linked multiple `indicators`  or indicators `block` or survey questions - cf above definition of indicators - this will select only from non - `auxiliary` indicators
 
 4. select one `country` - this will filter the `context` the choices options accordingly as well as the languages translation
 
