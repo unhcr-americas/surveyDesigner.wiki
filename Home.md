@@ -21,12 +21,13 @@ Those components relies on a minimized __technology stack__ that includes:
 
 You can find on this image a schema of the package based on two high level object-oriented [R6 class](https://r6.r-lib.org/articles/Introduction.html):
 
- - [Referential](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#referential)  - this object reflects all the elements managed by the [`referential-manager`](https://github.com/unhcr-americas/surveyDesigner/wiki/What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-survey-referential-manager-at-regional-level)
+ - [referential](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#referential)  - this object reflects all the elements managed by the [`global-survey-coordinato`](https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-global-survey-coordinator)
 
- - [Questionnaires](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires)  - this object reflects all the elements managed by the [`survey-manager`](https://github.com/unhcr-americas/surveyDesigner/wiki/What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-survey-manager-at-operation-level). It transforms the referential into one or more than one contextualized questionnaires
+ - [context](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context)  - this object reflects all the contextualization suported by the [`regional-survey-support`](https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-regional-survey-support). It reflects the referential based on requirement for each country 
 
-[![image](https://user-images.githubusercontent.com/1789444/227345175-f4c80230-1dae-44b4-bd74-c5ed316e7b23.png)](https://excalidraw.com/#json=bIYyNgTGycA19ceRd_pfo,078cOtErJzVESOOhSYL6jQ)
+ - [questionnaires](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires)  - this object reflects all the elements managed by the [`survey-focal-point`](https://github.com/unhcr-americas/surveyDesigner/wiki/A-Scope:-What-would-be-a-success-for-the-mission-as-user-of-the-app#for-the-operation-survey-focal-point). It transforms the referential into one or more than one contextualized questionnaires
 
+[![image](https://user-images.githubusercontent.com/1789444/229218825-ba7c48ac-9d82-4ad0-b4a0-7c782fb5a11a.png)](https://excalidraw.com/#json=Dt26AJRbhyR6e8WIzNBiJ,WuXG-1GLzYIScASKUJGP9g)
 
 ## Tools for project documentation
 
