@@ -169,7 +169,7 @@ Each single `xlsform objects` should at least the combination of data collection
 In order to build the `questionnaires` from the referential , the survey manager will need to set up a series of filters and include some additional information for contextualization: 
 
 
-1. select which `referential` to use 
+1. select which `context` to use 
 
 2. select target `population`  - This will filters what indicators can be calculated 
 
@@ -181,15 +181,10 @@ In order to build the `questionnaires` from the referential , the survey manager
 
 6. indicate how many data collection `waves `can be organized. This shall be done based on the analysis of questionnaire `duration` and indicator `accuracy`  
 
-7. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet)
+7. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet) within each sub-questionnaires
 
-8. contextualize labels if allowed based on the indication from `contextualize` and `contextualize_instruction`
+8. Adjust the defaults `block_sequence`
 
-9. Add operation specific ad-hoc questions
-
-10. Adjust the defaults `block_sequence`
-
-11. Submit a `referential patch`  to the referential manager so that the source referential can be potentially adjusted - (maybe to be managed as github issue...?)
 
 Once finalized, a  summary is generated to document the __Annual Survey Management Cycle__. The summary can highlight the main customization by doing a final comparison between the xlsform and the referential using [xlsform_compare](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/xlsform_compare.html) 
 
