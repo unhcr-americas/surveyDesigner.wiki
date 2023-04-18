@@ -48,12 +48,12 @@ For the questions part, the referential will match the standard xlsform structur
  *  `media::image` [xlsform Ref](https://xlsform.org/en/#media)
  *  `contextualize` boolean indicates if contextualizing the label is allowed  
  *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
- *  `duration` integer represent the number of second necessary to read the questions and the  linked answers (if the question is type select). This can be estimated by a function like [interview_duration](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/interview_duration.html). This variable is used to define if the total form interview remains within an acceptable total duration - aka 40 to 50 minutes and eventually suggest to spit the questionnaire within multiple data collection wave
  *  `block` This a way to note how different questions should remain grouped together - See also https://xlsform.org/en/#grouping-questions 
  *  `block_sequence` integer defining the sequence for the this block within the interview flow
  *  `sequence` integer defining the sequence for the variable within the block
  *  `mode` factor with possible value being  ALL, CAPI, CATI, and CAWI, which stand for Computer Assisted Personal Interviewing, Computer Assisted Telephone Interviewing, and Computer Assisted Web Interviewing. cf an explanation [here](https://www.geopoll.com/blog/capi-cati-cawi-research-methods)
  *  `check` define what type, if any, of [High Frequency Check](https://edouard-legoupil.github.io/HighFrequencyChecks/docs/index.html) should be applied using this variable 
+ *  `accuracy` expected level of accuracy for the indicators - can be used to prioritize the indicators over multiple data collection waves
  *  `chapter` string defines a high level research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `subchapter` string defines a high level sub research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `labelReport` - This should be a short label for the variable  - less than 80 char - will be used for reporting purpose so that it displays well in a chart - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
@@ -75,6 +75,7 @@ Also many responses options should map established [classification](https://im.u
  *  `labelReport` - This should be a short label for the modality  - less than 40 char - will be used for reporting purpose so that it displays well in a chart - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
  *  `contextualize` boolean indicates if contextualizing the label is allowed  
  *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
+
 
 ## `indicator`
 
@@ -163,7 +164,9 @@ Once language requirement have been defined for each country - then it should be
  *  `hint`   
  *  `required_message` 
  *  `constraint_message` 
+ *  `question_type` defines if this an ad-hoc context specific questions that was created during the context creation through a dialog between the regional survey support and the operation survey coordinator
  *  `contextualization_note` 
+*  `duration` integer represent the number of second necessary to read the questions and the  linked answers (if the question is type select). This can be estimated by a function like [interview_duration](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/interview_duration.html). This variable is used to define if the total form interview remains within an acceptable total duration - aka 40 to 50 minutes and eventually suggest to spit the questionnaire within multiple data collection wave
 
 ## `context_choice` 
 
@@ -190,21 +193,19 @@ Each single `xlsform objects` should at least the combination of data collection
 In order to build the `questionnaires` from the referential , the survey manager will need to set up a series of filters and include some additional information for contextualization: 
 
 
-1. select which `context` to use 
+1. select which `context` to use - i.e. select one `country` - this will filter the questions and the choices options accordingly as well as the languages translation
 
 2. select target `population`  - This will filters what indicators can be calculated 
 
 3. select `topic` and then linked multiple `indicators`  or indicators `block` or survey questions - cf above definition of indicators - this will select only from non - `auxiliary` indicators
 
-4. select one `country` - this will filter the `context` the choices options accordingly as well as the languages translation
+4. select data collection `mode`
 
-5. select data collection `mode`  
+5. indicate how many data collection `waves `can be organized. This shall be done based on the analysis of questionnaire `duration` and indicator `accuracy`   
+ 
+6. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet) within each sub-questionnaires
 
-6. indicate how many data collection `waves `can be organized. This shall be done based on the analysis of questionnaire `duration` and indicator `accuracy`  
-
-7. Define the `settings` - see [xlsform Ref](https://xlsform.org/en/#settings-worksheet) within each sub-questionnaires
-
-8. Adjust the defaults `block_sequence`
+7. Adjust the defaults `block_sequence`
 
 
 Once finalized, a  summary is generated to document the __Annual Survey Management Cycle__. The summary can highlight the main customization by doing a final comparison between the xlsform and the referential using [xlsform_compare](https://edouard-legoupil.github.io/XlsFormPrettyPrint/reference/xlsform_compare.html) 
