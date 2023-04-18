@@ -155,7 +155,7 @@ This table maps the relation one to many between one country and all the languag
 
 
 ## `context_survey`
-Once language requirement have been defined for each country - then it should be contextualized, in line with Global Recommendations, and through a dialog between the  relevant Regional Survey Support and the Operation Survey Focal Point
+Once language requirement have been defined for each country - then it should be contextualized, in line with Global Recommendations, and through a dialog between the  relevant Regional Survey Support and the Operation Survey Focal Point. This can include the addition of ad-hoc context specific questions. 
 
  * `context_id` 
  * `name`
