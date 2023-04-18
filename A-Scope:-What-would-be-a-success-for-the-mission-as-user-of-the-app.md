@@ -38,11 +38,11 @@ The referential:
 
 ##  For the Regional Survey Support 
 
-The Regional Survey Support will mostly benefit from a tool to pro-actively enforce __Quality Assurance__ for Survey Data Collection. The objective for this role is to maintain [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context). Context are declensions of the _root_ referential. 
+The Regional Survey Support will mostly benefit from a tool to pro-actively enforce __Quality Assurance__ for Survey Data Collection. The objective for this role is to maintain [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context). `context` are declensions of the _root_ referential. 
 
 Typically, the regional survey support, working together with the Operation Survey Focal Point, will:
 
-  1. Define an initial mapping between a country and one or more languages
+  1. Define an initial mapping between a country and one or more languages in order to create a new `context`. 
 
   2. Adjust the labels for all _contextualize-able_ questions and response for all the languages defined in the initial mapping based on the indication from `contextualize` and `contextualize_instruction`  
 
@@ -56,7 +56,7 @@ Typically, the regional survey support, working together with the Operation Surv
 
 The Operation Survey Focal Point will mostly benefit from a tool to manage the __Annual Survey Management Cycle__ so that resources allocation can be optimized. 
 
-The objective for this role is to create [`questionnaires`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires). 
+The objective for this role is to create [`questionnaires`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires) based on their specific [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context). 
 
 
 [![image](https://user-images.githubusercontent.com/1789444/226973633-60254a0f-18f7-49d1-b3cc-af0fd93af634.png)](https://excalidraw.com/#json=iHntfQg6XEo8GtlS7dYj8,7ldRbELaTDIZuPp_u6rHyw)
