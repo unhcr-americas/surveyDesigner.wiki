@@ -42,9 +42,9 @@ The Regional Survey Support will mostly benefit from a tool to pro-actively enfo
 
 Typically, the regional survey support, working together with the Operation Survey Focal Point, will:
 
-  1. Define an initial mapping between a country and one or more languages in order to create a new `context`. 
+  1. Define an initial mapping between a country and one or more languages in order to create a new `context`. When a `context` is created, labels are translated accordingly  for all the languages defined in the initial mapping and then potentially manually revised. All of this is keep under version control (update_date, update_by) to keep some audit track
 
-  2. Adjust the labels for all _contextualize-able_ questions and response for all the languages defined in the initial mapping based on the indication from `contextualize` and `contextualize_instruction`  
+  2. Adjust the labels for all _contextualize-able_ questions and response based on the indication from `contextualize` and `contextualize_instruction`  
 
   3. Add Operation specific ad-hoc questions - ensuring that they are not already covered by standard questions from the referential
  
@@ -56,7 +56,7 @@ Typically, the regional survey support, working together with the Operation Surv
 
 The Operation Survey Focal Point will mostly benefit from a tool to manage the __Annual Survey Management Cycle__ so that resources allocation can be optimized. 
 
-The objective for this role is to create [`questionnaires`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires) based on their specific [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context). 
+The objective for this role is to create [`questionnaires`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#questionnaires) (aka one or more than one `xlsform`, each of them creating a new data collection project...) based on their specific [`context`](https://github.com/unhcr-americas/surveyDesigner/wiki/D---Annex---Documentation-of-referential-and-questionnaires#context). 
 
 
 [![image](https://user-images.githubusercontent.com/1789444/226973633-60254a0f-18f7-49d1-b3cc-af0fd93af634.png)](https://excalidraw.com/#json=iHntfQg6XEo8GtlS7dYj8,7ldRbELaTDIZuPp_u6rHyw)
