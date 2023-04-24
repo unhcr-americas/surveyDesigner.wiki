@@ -69,9 +69,8 @@ Also many responses options should map established [classification](https://im.u
  *  `referential_id`
  *  `list_name` this should be referenced within `type` when type starts with `select_one` or `select_multiple`
  *  `name` unique id for the modality - __defined as a standard global codebook__
- *  `label::English (en)` - This is the master version for the label - defined in English - The labels can be contextualized for each country based on predefined instructions
+ *  `label` - This is the master version for the label - defined in English - The labels can be contextualized for each country based on predefined instructions
  *  `order` integer  - if null the variable is not considered as ordinal -   used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
- *  `country` - can be used to define modalities option that would be used only for a specific country
  *  `labelReport` - This should be a short label for the modality  - less than 40 char - will be used for reporting purpose so that it displays well in a chart - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/) 
  *  `contextualize` boolean indicates if contextualizing the label is allowed  
  *  `contextualize_instruction` string in case contextualizing the label is allowed, instruction to follow to guide the contextualization
@@ -87,7 +86,9 @@ cf [Question Bank](https://im.unhcr.org/qb/indicators)
  *  `name` unique id for the indicator - __defined as a standard global codebook__
  *  `labelReport` - This should be a short label for the indicators  - less than 80 char - will be used for reporting purpose so that it displays well in a chart  - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
  *  `hintReport` Can be used to provide a longer description of the indicators - as well as potential green, orange, red standard threshold value for the indicator when interpreting it..  - used by  [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
- *  `auxiliary` boolean define if this an auxiliary indicator - meaning an intermediate calculation done to build the final indicators 
+ *  `list_name` in case indicator results is discrete, make a refence within the choices elements of the labels to use
+ *  `repeatvar` in case of multiple frame in the dataset, indicate in wich frame the indicator should be appended
+ *  `ind_type` defines if the indicator defines a `population`, a `disaggregation`, a `final` or only an `auxiliary` (meaning an intermediate calculation done to build the final indicators) 
  *  `sequence`  integer - use to define an order - important to ensure that auxiliary variables are created first in order to calculate the final indicators
  *  `block` This a way to note how different indicators should be consistently calculated together - it will ease quick selection of multiple indicators with one single instructions - for instance all indicators that linked to the same selected impact or outcome
  *  `chapter` string defines a high level research question - used to group variables together when generating the automatic data exploration report with [kobocruncher](https://edouard-legoupil.github.io/kobocruncher/)
