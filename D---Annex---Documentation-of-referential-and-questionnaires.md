@@ -30,12 +30,12 @@ For the questions part, the referential will match the standard xlsform structur
  *  `referential_id`   
  *  `type` [xlsform Ref](https://xlsform.org/en/#question-types)
  *  `name` unique id for the variable - __defined as a standard global codebook__
- *  `label::English (en)`   - This is the master version for the label - defined in English - The labels can be contextualized for each country based on predefined instructions
- *  `hint::English (en)` [xlsform Ref](https://xlsform.org/en/#hints) - This is the master version for the hint label - defined in English
+ *  `label`   - This is the master version for the label - defined in English per convention and defaults - The labels can be translated and contextualized for each country based on predefined instructions
+ *  `hint` [xlsform Ref](https://xlsform.org/en/#hints) - This is the master version for the hint label - defined in English
  *  `required` [xlsform Ref](https://xlsform.org/en/#required)
- *  `required_message::English (en)`  [xlsform Ref](https://xlsform.org/en/#required-message) - defined in English - The labels can be contextualized for each country based on predefined instructions
+ *  `required_message`  [xlsform Ref](https://xlsform.org/en/#required-message) - defined in English - The labels can be contextualized for each country based on predefined instructions
  *  `constraint` [xlsform Ref](https://xlsform.org/en/#constraints)
- *  `constraint_message::English (en)` [xlsform Ref](https://xlsform.org/en/#constraints) defined in English - The labels can be contextualized for each country based on predefined instructions
+ *  `constraint_message` [xlsform Ref](https://xlsform.org/en/#constraints) defined in English - The labels can be contextualized for each country based on predefined instructions
  *  `relevant` [xlsform Ref](https://xlsform.org/en/#skipping)
  *  `appearance` [xlsform Ref](https://xlsform.org/en/#appearance)
  *  `calculation` [xlsform Ref](https://xlsform.org/en/#calculation)
